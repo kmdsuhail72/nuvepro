@@ -47,8 +47,27 @@ const PAGE_TITLES: Record<NuveproPage, string> = {
   "solution-hackathons": "Hackathons | Real-World Readiness with Hackathons — Nuvepro",
 };
 
+const BASE_PREFIX = (import.meta.env.BASE_URL || "/").replace(/\/+$/, "");
+
+function stripBasePath(pathname: string): string {
+  if (!BASE_PREFIX) return pathname || "/";
+  const lower = pathname.toLowerCase();
+  const baseLower = BASE_PREFIX.toLowerCase();
+  if (lower === baseLower || lower.startsWith(`${baseLower}/`)) {
+    const rest = pathname.slice(BASE_PREFIX.length);
+    return rest.length > 0 ? rest : "/";
+  }
+  return pathname || "/";
+}
+
+function withBasePath(appPath: string): string {
+  const normalized = appPath.startsWith("/") ? appPath : `/${appPath}`;
+  if (!BASE_PREFIX) return normalized;
+  return normalized === "/" ? `${BASE_PREFIX}/` : `${BASE_PREFIX}${normalized}`;
+}
+
 export function resolvePageFromPath(pathname: string): NuveproPage {
-  const clean = pathname.toLowerCase().replace(/\/+$/, "");
+  const clean = stripBasePath(pathname).toLowerCase().replace(/\/+$/, "");
   return PATH_TO_PAGE[clean] ?? "home";
 }
 
@@ -71,12 +90,13 @@ export function navigateTo(href: string) {
   }
 
   const [rawPath, rawHash] = href.split("#");
-  const targetPath = rawPath && rawPath.length > 0 ? rawPath : "/";
+  const targetAppPath = rawPath && rawPath.length > 0 ? rawPath : "/";
+  const fullTargetPath = withBasePath(targetAppPath);
   const currentPage = resolvePageFromPath(window.location.pathname);
-  const targetPage = resolvePageFromPath(targetPath);
+  const targetPage = resolvePageFromPath(targetAppPath);
 
-  if (targetPage !== currentPage || window.location.pathname !== targetPath) {
-    const nextUrl = rawHash ? `${targetPath}#${rawHash}` : targetPath;
+  if (targetPage !== currentPage || window.location.pathname !== fullTargetPath) {
+    const nextUrl = rawHash ? `${fullTargetPath}#${rawHash}` : fullTargetPath;
     window.history.pushState({}, "", nextUrl);
     window.dispatchEvent(new CustomEvent("nuvepro:navigate", { detail: { page: targetPage, hash: rawHash ?? "" } }));
   }
