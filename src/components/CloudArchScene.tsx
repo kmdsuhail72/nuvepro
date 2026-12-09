@@ -50,8 +50,8 @@ function CloudArchitecture({
   const targetHaloRef = useRef<Mesh>(null);
   const elapsed = useRef(0);
 
-  const cyanColor = useMemo(() => new Color("#88DDFF"), []);
-  const periwinkleColor = useMemo(() => new Color("#A59CFF"), []);
+  const cyanColor = useMemo(() => new Color("#F08A3C"), []);
+  const periwinkleColor = useMemo(() => new Color("#8B5CF6"), []);
 
   const edgeCurves = useMemo(() => {
     return EDGES.map(([aIdx, bIdx]) => {
@@ -112,9 +112,9 @@ function CloudArchitecture({
         <group key={i}>
           <mesh geometry={edge.geom}>
             <meshBasicMaterial
-              color={i % 2 === 0 ? "#88DDFF" : "#A59CFF"}
+              color={i % 2 === 0 ? "#F08A3C" : "#8B5CF6"}
               transparent
-              opacity={0.32}
+              opacity={0.34}
               blending={AdditiveBlending}
               depthWrite={false}
             />
@@ -125,7 +125,7 @@ function CloudArchitecture({
             }}
           >
             <sphereGeometry args={[0.045, 12, 12]} />
-            <meshBasicMaterial color="#88DDFF" transparent opacity={0.9} blending={AdditiveBlending} depthWrite={false} />
+            <meshBasicMaterial color="#F08A3C" transparent opacity={0.9} blending={AdditiveBlending} depthWrite={false} />
           </mesh>
         </group>
       ))}
@@ -138,8 +138,8 @@ function CloudArchitecture({
             {node.isDeployedTarget ? (
               <meshStandardMaterial
                 ref={targetMatRef}
-                color="#88DDFF"
-                emissive="#A59CFF"
+                color="#F08A3C"
+                emissive="#8B5CF6"
                 emissiveIntensity={0.45}
                 roughness={0.18}
                 metalness={0.2}
@@ -148,7 +148,7 @@ function CloudArchitecture({
               />
             ) : (
               <meshPhysicalMaterial
-                color="#A59CFF"
+                color="#C4B5FD"
                 transmission={0.82}
                 thickness={0.8}
                 roughness={0.15}
@@ -163,7 +163,7 @@ function CloudArchitecture({
             <mesh ref={targetHaloRef}>
               <sphereGeometry args={[node.size * 1.45, 20, 20]} />
               <meshBasicMaterial
-                color="#88DDFF"
+                color="#F08A3C"
                 transparent
                 opacity={deployedActive ? 0.28 : 0.08}
                 blending={AdditiveBlending}
@@ -199,9 +199,9 @@ export default function CloudArchScene({
   return (
     <div className="h-full w-full">
       <Canvas dpr={[1, 1.35]} camera={{ position: [0, 0, 5.4], fov: 44 }} gl={{ antialias: true, alpha: true }}>
-        <ambientLight intensity={0.7} color="#131A2A" />
-        <pointLight position={[-3, 2.5, 3]} intensity={14} color="#88DDFF" />
-        <pointLight position={[3, -2, 3]} intensity={12} color="#A59CFF" />
+        <ambientLight intensity={0.7} color="#1E132B" />
+        <pointLight position={[-3, 2.5, 3]} intensity={14} color="#F08A3C" />
+        <pointLight position={[3, -2, 3]} intensity={12} color="#8B5CF6" />
         <CloudArchitecture deployedActive={deployedActive} fastMode={fastMode} reducedMotion={reducedMotion} />
       </Canvas>
     </div>

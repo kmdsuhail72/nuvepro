@@ -29,14 +29,14 @@ export function TestimonialsAndShoutouts() {
   return (
     <>
       {/* Success and Satisfied Client Stories */}
-      <section className="border-t border-white/[0.07] bg-[#0B0F19] py-20">
+      <section className="border-t border-border bg-background py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <RevealSection className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <p className="font-mono text-xs font-medium uppercase tracking-[0.22em] text-[#88DDFF]">
+              <p className="font-mono text-xs font-medium uppercase tracking-[0.22em] text-brand-deep">
                 Client Stories
               </p>
-              <h2 className="mt-3 font-display text-4xl font-medium text-[#F8FAFC] sm:text-5xl">
+              <h2 className="mt-3 font-display text-4xl font-medium text-heading sm:text-5xl">
                 Success and <span className="holo-gradient-text font-semibold">Satisfied Client</span> Stories
               </h2>
             </div>
@@ -45,7 +45,7 @@ export function TestimonialsAndShoutouts() {
                 type="button"
                 onClick={() => stepStory(-1)}
                 aria-label="Previous client story"
-                className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/[0.04] text-[#F8FAFC] transition hover:border-[#88DDFF] hover:text-[#88DDFF]"
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-border bg-secondary/70 text-heading transition hover:border-brand hover:text-brand-deep"
               >
                 <ChevronLeft className="h-4 w-4" />
               </button>
@@ -53,7 +53,7 @@ export function TestimonialsAndShoutouts() {
                 type="button"
                 onClick={() => stepStory(1)}
                 aria-label="Next client story"
-                className="flex h-10 w-10 items-center justify-center rounded-full border border-white/15 bg-white/[0.04] text-[#F8FAFC] transition hover:border-[#88DDFF] hover:text-[#88DDFF]"
+                className="flex h-10 w-10 items-center justify-center rounded-full border border-border bg-secondary/70 text-heading transition hover:border-brand hover:text-brand-deep"
               >
                 <ChevronRight className="h-4 w-4" />
               </button>
@@ -66,21 +66,21 @@ export function TestimonialsAndShoutouts() {
                 <span className="holo-gradient-text font-display text-5xl font-medium leading-none select-none">
                   &ldquo;
                 </span>
-                <blockquote className="mt-2 text-lg leading-relaxed text-[#F8FAFC] sm:text-xl">
+                <blockquote className="mt-2 text-lg leading-relaxed text-heading sm:text-xl">
                   {activeStory.quote}
                 </blockquote>
 
-                <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-white/[0.08] pt-6">
+                <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-border pt-6">
                   <div className="flex items-center gap-4">
-                    <span className="relative flex h-14 w-14 items-center justify-center rounded-full shadow-[0_0_20px_-6px_rgba(136,221,255,0.4)]">
+                    <span className="relative flex h-14 w-14 items-center justify-center rounded-full shadow-[0_0_20px_-6px_rgba(240,138,60,0.4)]">
                       <span aria-hidden="true" className="conic-ring-spin absolute inset-0 rounded-full opacity-80" />
-                      <span className="relative flex h-[50px] w-[50px] items-center justify-center rounded-full bg-[#0B0F19] font-display text-sm font-medium text-[#F8FAFC]">
+                      <span className="relative flex h-[50px] w-[50px] items-center justify-center rounded-full bg-background font-display text-sm font-medium text-heading">
                         {initials}
                       </span>
                     </span>
                     <div>
-                      <p className="font-display text-base font-medium text-[#F8FAFC]">{activeStory.name}</p>
-                      <p className="text-sm text-[#88DDFF]">{activeStory.role}</p>
+                      <p className="font-display text-base font-medium text-heading">{activeStory.name}</p>
+                      <p className="text-sm text-brand-deep">{activeStory.role}</p>
                     </div>
                   </div>
 
@@ -93,7 +93,7 @@ export function TestimonialsAndShoutouts() {
                         aria-label={`Show ${s.company} story`}
                         className={`h-2 rounded-full transition-all duration-300 ${
                           idx === storyIdx
-                            ? "w-8 bg-gradient-to-r from-[#88DDFF] to-[#A59CFF]"
+                            ? "w-8 bg-gradient-to-r from-brand to-nebula-light"
                             : "w-2 bg-white/20 hover:bg-white/40"
                         }`}
                       />
@@ -107,13 +107,13 @@ export function TestimonialsAndShoutouts() {
       </section>
 
       {/* Shoutouts From Customers For The Team */}
-      <section className="bg-[#0B0F19] py-20">
+      <section className="bg-background py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <RevealSection className="max-w-3xl">
-            <p className="font-mono text-xs font-medium uppercase tracking-[0.22em] text-[#88DDFF]">
+            <p className="font-mono text-xs font-medium uppercase tracking-[0.22em] text-brand-deep">
               Team Recognition
             </p>
-            <h2 className="mt-3 font-display text-3xl font-medium text-[#F8FAFC] sm:text-5xl">
+            <h2 className="mt-3 font-display text-3xl font-medium text-heading sm:text-5xl">
               Shoutouts From Customers <span className="holo-gradient-text font-semibold">For The Team</span>
             </h2>
           </RevealSection>
@@ -128,25 +128,25 @@ export function TestimonialsAndShoutouts() {
                   <div className="relative flex h-full flex-col">
                     <div className="flex items-start justify-between gap-3">
                       <div>
-                        <h3 className="font-display text-base font-medium text-[#F8FAFC]">{s.name}</h3>
-                        <p className="font-mono text-xs font-medium text-[#88DDFF]">{s.title}</p>
+                        <h3 className="font-display text-base font-medium text-heading">{s.name}</h3>
+                        <p className="font-mono text-xs font-medium text-brand-deep">{s.title}</p>
                       </div>
-                      <MessageSquareQuote className="h-5 w-5 shrink-0 text-[#88DDFF]/55" />
+                      <MessageSquareQuote className="h-5 w-5 shrink-0 text-brand-deep/55" />
                     </div>
 
-                    <p className="mt-4 text-sm leading-relaxed text-[#94A3B8]">{text}</p>
+                    <p className="mt-4 text-sm leading-relaxed text-muted-foreground">{text}</p>
 
                     {isLong && (
                       <button
                         type="button"
                         onClick={() => setExpanded((prev) => ({ ...prev, [s.name]: !prev[s.name] }))}
-                        className="mt-2 self-start font-mono text-xs font-medium text-[#88DDFF] hover:text-[#F8FAFC]"
+                        className="mt-2 self-start font-mono text-xs font-medium text-brand-deep hover:text-heading"
                       >
                         {isOpen ? "Show less" : "Read more"}
                       </button>
                     )}
 
-                    <p className="mt-auto border-t border-white/[0.08] pt-4 text-xs leading-relaxed text-[#94A3B8]/80">
+                    <p className="mt-auto border-t border-border pt-4 text-xs leading-relaxed text-muted-foreground/80">
                       {s.from}
                     </p>
                   </div>

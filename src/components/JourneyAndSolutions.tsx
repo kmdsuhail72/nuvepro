@@ -7,23 +7,23 @@ export function JourneyAndSolutions() {
   return (
     <>
       {/* How We Do It — Isometric Glass Platform Pathway */}
-      <section className="relative overflow-hidden bg-gradient-to-b from-[#0B0F19] to-[#131A2A] py-20">
-        <div className="pointer-events-none absolute -right-24 top-16 h-80 w-80 rounded-full border border-[#88DDFF]/10" />
-        <div className="pointer-events-none absolute -right-12 top-28 h-56 w-56 rounded-full border border-[#A59CFF]/15" />
+      <section className="relative overflow-hidden bg-gradient-to-b from-background to-card py-20">
+        <div className="pointer-events-none absolute -right-24 top-16 h-80 w-80 rounded-full border border-brand/10" />
+        <div className="pointer-events-none absolute -right-12 top-28 h-56 w-56 rounded-full border border-nebula-light/15" />
 
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <RevealSection className="max-w-3xl">
-            <p className="font-mono text-xs font-medium uppercase tracking-[0.22em] text-[#88DDFF]">How We Do It</p>
-            <h2 className="mt-3 font-display text-4xl font-medium text-[#F8FAFC] sm:text-5xl">
+            <p className="font-mono text-xs font-medium uppercase tracking-[0.22em] text-brand-deep">How We Do It</p>
+            <h2 className="mt-3 font-display text-4xl font-medium text-heading sm:text-5xl">
               From Capability Gaps to <span className="holo-gradient-text font-semibold">Delivery-Ready</span> Teams
             </h2>
-            <p className="mt-4 text-base leading-[1.6] text-[#94A3B8] sm:text-[17px]">
+            <p className="mt-4 text-base leading-[1.6] text-muted-foreground sm:text-[17px]">
               Nuvepro ensures your workforce is ready to perform from day one, by combining hands-on skill development
               with real-world validation &ndash; all mapped to the outcomes that matter.
             </p>
           </RevealSection>
 
-          <p className="mt-12 font-mono text-xs font-medium uppercase tracking-[0.22em] text-[#94A3B8]">
+          <p className="mt-12 font-mono text-xs font-medium uppercase tracking-[0.22em] text-muted-foreground">
             A Proven Journey for a Skills-Ready Organisation
           </p>
 
@@ -31,9 +31,9 @@ export function JourneyAndSolutions() {
           <div className="relative mt-6">
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute left-8 right-8 top-1/2 hidden h-px -translate-y-1/2 overflow-hidden bg-gradient-to-r from-[#88DDFF]/30 to-[#A59CFF]/30 md:block"
+              className="pointer-events-none absolute left-8 right-8 top-1/2 hidden h-px -translate-y-1/2 overflow-hidden bg-gradient-to-r from-brand/30 to-nebula-light/30 md:block"
             >
-              <div className="animate-scan-pulse h-full w-1/4 bg-gradient-to-r from-transparent via-[#88DDFF] to-[#A59CFF]" />
+              <div className="animate-scan-pulse h-full w-1/4 bg-gradient-to-r from-transparent via-brand to-nebula-light" />
             </div>
 
             <RevealSection className="relative grid gap-8 md:grid-cols-3">
@@ -42,21 +42,21 @@ export function JourneyAndSolutions() {
                   {/* 2 stacked subtle frosted glass data layers beneath each platform */}
                   <div
                     aria-hidden="true"
-                    className="absolute inset-x-6 bottom-1 h-14 rounded-2xl border border-[#A59CFF]/20 bg-white/[0.02] backdrop-blur-sm transition-transform duration-300 group-hover:translate-y-1"
+                    className="absolute inset-x-6 bottom-1 h-14 rounded-2xl border border-nebula-light/20 bg-secondary/70 backdrop-blur-sm transition-transform duration-300 group-hover:translate-y-1"
                     style={{ transform: "perspective(800px) rotateX(18deg)" }}
                   />
                   <div
                     aria-hidden="true"
-                    className="absolute inset-x-3 bottom-4 h-14 rounded-2xl border border-[#88DDFF]/25 bg-white/[0.03] backdrop-blur-sm transition-transform duration-300 group-hover:translate-y-0.5"
+                    className="absolute inset-x-3 bottom-4 h-14 rounded-2xl border border-brand/25 bg-secondary/70 backdrop-blur-sm transition-transform duration-300 group-hover:translate-y-0.5"
                     style={{ transform: "perspective(800px) rotateX(12deg)" }}
                   />
 
                   <HoloTiltCard className="relative rounded-2xl p-7">
-                    <span className="inline-block rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 font-mono text-xs font-medium text-[#88DDFF]">
+                    <span className="inline-block rounded-full border border-border bg-secondary/70 px-3 py-1 font-mono text-xs font-medium text-brand-deep">
                       {s.step}
                     </span>
-                    <h3 className="mt-5 font-display text-2xl font-medium text-[#F8FAFC]">{s.title}</h3>
-                    <p className="mt-2 text-sm leading-relaxed text-[#94A3B8]">{s.description}</p>
+                    <h3 className="mt-5 font-display text-2xl font-medium text-heading">{s.title}</h3>
+                    <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{s.description}</p>
                   </HoloTiltCard>
                 </div>
               ))}
@@ -67,10 +67,10 @@ export function JourneyAndSolutions() {
             <HoloTiltCard className="rounded-3xl p-7 sm:p-10">
               <div className="relative grid items-center gap-8 lg:grid-cols-[1.2fr_0.8fr]">
                 <div>
-                  <p className="font-mono text-xs font-medium uppercase tracking-[0.2em] text-[#88DDFF]">
+                  <p className="font-mono text-xs font-medium uppercase tracking-[0.2em] text-brand-deep">
                     While others offer course libraries,
                   </p>
-                  <p className="mt-2 font-display text-2xl font-medium leading-snug text-[#F8FAFC] sm:text-3xl">
+                  <p className="mt-2 font-display text-2xl font-medium leading-snug text-heading sm:text-3xl">
                     Nuvepro ensures that{" "}
                     <span className="holo-gradient-text font-semibold">learning leads to readiness,</span> so you stop
                     training for the sake of it and start building teams that perform.
@@ -88,9 +88,9 @@ export function JourneyAndSolutions() {
                   {JOURNEY_IMPACTS.map((impact) => (
                     <li
                       key={impact}
-                      className="flex items-center gap-2.5 rounded-xl border border-white/[0.08] bg-white/[0.03] px-4 py-3 text-sm font-medium text-[#F8FAFC]"
+                      className="flex items-center gap-2.5 rounded-xl border border-border bg-secondary/70 px-4 py-3 text-sm font-medium text-heading"
                     >
-                      <CheckCircle2 className="h-4 w-4 shrink-0 text-[#88DDFF]" />
+                      <CheckCircle2 className="h-4 w-4 shrink-0 text-brand-deep" />
                       {impact}
                     </li>
                   ))}
@@ -102,14 +102,14 @@ export function JourneyAndSolutions() {
       </section>
 
       {/* Nuvepro's Solutions */}
-      <section id="solutions" className="relative border-t border-white/[0.07] bg-[#0B0F19] py-20">
+      <section id="solutions" className="relative border-t border-border bg-background py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <RevealSection className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
-              <p className="font-mono text-xs font-medium uppercase tracking-[0.22em] text-[#88DDFF]">
+              <p className="font-mono text-xs font-medium uppercase tracking-[0.22em] text-brand-deep">
                 Nuvepro&rsquo;s Solutions
               </p>
-              <h2 className="mt-3 font-display text-4xl font-medium text-[#F8FAFC] sm:text-5xl">
+              <h2 className="mt-3 font-display text-4xl font-medium text-heading sm:text-5xl">
                 Solving Enterprise <span className="holo-gradient-text font-semibold">Talent Readiness</span> at Scale
               </h2>
             </div>
@@ -131,7 +131,7 @@ export function JourneyAndSolutions() {
                 rel="noreferrer"
                 className="btn-holo-ghost inline-flex items-center gap-2 rounded-full px-4 py-2.5 font-mono text-xs font-medium"
               >
-                <Newspaper className="h-4 w-4 text-[#88DDFF]" />
+                <Newspaper className="h-4 w-4 text-brand-deep" />
                 Nuvepro in the News
               </a>
             </div>
@@ -154,11 +154,11 @@ export function JourneyAndSolutions() {
               >
                 <HoloTiltCard className="flex h-full flex-col rounded-2xl p-6">
                   <div className="relative flex h-full flex-col">
-                    <h3 className="font-display text-xl font-medium text-[#F8FAFC] transition group-hover:text-[#88DDFF]">
+                    <h3 className="font-display text-xl font-medium text-heading transition group-hover:text-brand-deep">
                       {sol.title}
                     </h3>
-                    <p className="mt-3 text-sm leading-relaxed text-[#94A3B8]">{sol.summary}</p>
-                    <span className="mt-auto inline-flex items-center gap-1.5 pt-6 font-mono text-xs font-medium uppercase tracking-wider text-[#88DDFF]">
+                    <p className="mt-3 text-sm leading-relaxed text-muted-foreground">{sol.summary}</p>
+                    <span className="mt-auto inline-flex items-center gap-1.5 pt-6 font-mono text-xs font-medium uppercase tracking-wider text-brand-deep">
                       Explore Solution{" "}
                       <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
                     </span>

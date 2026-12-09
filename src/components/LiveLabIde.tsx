@@ -38,7 +38,7 @@ const KEYWORDS = new Set(["import", "from", "const", "new", "await"]);
 
 function HighlightedCodeLine({ text }: { text: string }) {
   if (text.trimStart().startsWith("//")) {
-    return <span className="text-[#94A3B8]/50">{text}</span>;
+    return <span className="text-on-dark-muted/60">{text}</span>;
   }
 
   // Split around single-quoted strings, keywords, and identifiers cleanly
@@ -49,20 +49,20 @@ function HighlightedCodeLine({ text }: { text: string }) {
       {tokens.map((tok, i) => {
         if (tok.startsWith("'") && tok.endsWith("'")) {
           return (
-            <span key={i} className="text-[#FFB8A9]">
+            <span key={i} className="text-gold">
               {tok}
             </span>
           );
         }
         if (KEYWORDS.has(tok)) {
           return (
-            <span key={i} className="text-[#88DDFF]">
+            <span key={i} className="text-brand">
               {tok}
             </span>
           );
         }
         return (
-          <span key={i} className="text-[#F8FAFC]">
+          <span key={i} className="text-on-dark">
             {tok}
           </span>
         );
@@ -278,7 +278,7 @@ export function LiveLabIde() {
       {/* Soft Periwinkle & Icy Cyan radial aura behind window */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -inset-4 rounded-3xl bg-[radial-gradient(circle_at_55%_48%,rgba(165,156,255,0.16),rgba(136,221,255,0.08)_46%,transparent_72%)] blur-2xl"
+        className="pointer-events-none absolute -inset-4 rounded-3xl bg-[radial-gradient(circle_at_55%_48%,rgba(139,92,246,0.16),rgba(240,138,60,0.08)_46%,transparent_72%)] blur-2xl"
         style={{ opacity: scrollState.bgOpacity }}
       />
 
@@ -300,7 +300,7 @@ export function LiveLabIde() {
       >
         {/* Top-Right Floating Glass Tag: "Skills Validated: 98%" */}
         <div
-          className="pointer-events-none absolute -right-3 -top-6 z-20 hidden items-center gap-2.5 rounded-2xl border border-white/10 bg-[#131A2A]/85 px-3.5 py-2 shadow-[0_14px_30px_rgba(0,0,0,0.45)] backdrop-blur-xl transition-transform duration-300 md:flex"
+          className="pointer-events-none absolute -right-3 -top-6 z-20 hidden items-center gap-2.5 rounded-2xl border border-border bg-card/85 px-3.5 py-2 shadow-[0_14px_30px_rgba(0,0,0,0.45)] backdrop-blur-xl transition-transform duration-300 md:flex"
           style={{
             transform: tilt.hovering ? "translate(4px, -4px)" : "translate(0px, 0px)",
           }}
@@ -312,52 +312,52 @@ export function LiveLabIde() {
               cy="14"
               r="10"
               fill="none"
-              stroke="#88DDFF"
+              stroke="var(--brand)"
               strokeWidth="2.5"
               strokeDasharray="62.83"
               strokeDashoffset="1.26"
               strokeLinecap="round"
             />
           </svg>
-          <span className="font-mono text-[11px] font-medium text-[#F8FAFC]">
-            Skills Validated: <span className="text-[#88DDFF]">98%</span>
+          <span className="font-mono text-[11px] font-medium text-heading">
+            Skills Validated: <span className="text-brand-deep">98%</span>
           </span>
         </div>
 
         {/* Bottom-Left Floating Glass Tag: "Deployment Time: 4m 12s" */}
         <div
-          className="pointer-events-none absolute -bottom-5 -left-4 z-20 hidden items-center gap-2 rounded-2xl border border-white/10 bg-[#131A2A]/85 px-3.5 py-2 shadow-[0_14px_30px_rgba(0,0,0,0.45)] backdrop-blur-xl transition-transform duration-300 md:flex"
+          className="pointer-events-none absolute -bottom-5 -left-4 z-20 hidden items-center gap-2 rounded-2xl border border-border bg-card/85 px-3.5 py-2 shadow-[0_14px_30px_rgba(0,0,0,0.45)] backdrop-blur-xl transition-transform duration-300 md:flex"
           style={{
             transform: tilt.hovering ? "translate(-4px, 4px)" : "translate(0px, 0px)",
           }}
         >
-          <span className="h-1.5 w-1.5 rounded-full bg-[#FFB8A9]" />
-          <span className="font-mono text-[11px] text-[#94A3B8]">
-            Deployment Time: <span className="font-medium text-[#F8FAFC]">4m 12s</span>
+          <span className="h-1.5 w-1.5 rounded-full bg-gold" />
+          <span className="font-mono text-[11px] text-muted-foreground">
+            Deployment Time: <span className="font-medium text-heading">4m 12s</span>
           </span>
         </div>
 
         {/* Floating Holographic Glass IDE Window */}
         <div className="ide-window relative overflow-hidden rounded-[20px]">
           {/* A. Window Chrome (Top Bar) */}
-          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-white/[0.08] bg-[#131A2A]/75 px-4 py-3">
-            {/* Left: Soft Cyan, Periwinkle & Rose Gold Dots */}
+          <div className="flex flex-wrap items-center justify-between gap-2 border-b border-navy-soft bg-navy-soft/90 px-4 py-3">
+            {/* Left: Brand Orange, Violet & Gold Dots */}
             <div className="flex items-center gap-2" aria-hidden="true">
-              <span className="h-2.5 w-2.5 rounded-full bg-[#88DDFF]" />
-              <span className="h-2.5 w-2.5 rounded-full bg-[#A59CFF]" />
-              <span className="h-2.5 w-2.5 rounded-full bg-[#FFB8A9]" />
+              <span className="h-2.5 w-2.5 rounded-full bg-brand text-primary-foreground" />
+              <span className="h-2.5 w-2.5 rounded-full bg-nebula-light" />
+              <span className="h-2.5 w-2.5 rounded-full bg-gold" />
             </div>
 
             {/* Center: Tab Pill */}
-            <div className="flex items-center gap-1.5 rounded-full border border-white/[0.07] bg-[#0B0F19]/75 px-3 py-1 font-mono text-[11px] text-[#94A3B8]">
-              <Terminal className="h-3 w-3 text-[#88DDFF]" aria-hidden="true" />
+            <div className="flex items-center gap-1.5 rounded-full border border-navy-soft bg-navy/85 px-3 py-1 font-mono text-[11px] text-on-dark-muted">
+              <Terminal className="h-3 w-3 text-brand" aria-hidden="true" />
               <span>nuvepro-lab:~/aws-eks-cluster</span>
             </div>
 
             {/* Right: Live Status & Run Trigger */}
             <div className="flex items-center gap-2.5">
-              <span className="inline-flex items-center gap-1.5 font-mono text-[11px] text-[#94A3B8]">
-                <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#88DDFF]" />
+              <span className="inline-flex items-center gap-1.5 font-mono text-[11px] text-on-dark-muted">
+                <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-brand text-primary-foreground" />
                 Live
               </span>
               <button
@@ -365,9 +365,9 @@ export function LiveLabIde() {
                 onMouseEnter={triggerFastRun}
                 onMouseLeave={() => setFastMode(false)}
                 onClick={triggerFastRun}
-                className="inline-flex items-center gap-1 rounded-full border border-[#88DDFF]/40 bg-gradient-to-r from-[#88DDFF]/15 to-[#A59CFF]/15 px-2.5 py-1 font-mono text-[11px] font-medium text-[#F8FAFC] transition hover:border-[#88DDFF] hover:from-[#88DDFF]/25 hover:to-[#A59CFF]/25"
+                className="inline-flex items-center gap-1 rounded-full border border-brand/45 bg-gradient-to-r from-brand/20 to-nebula/20 px-2.5 py-1 font-mono text-[11px] font-medium text-on-dark transition hover:border-brand hover:from-brand/30 hover:to-nebula/30"
               >
-                <Play className="h-2.5 w-2.5 fill-current text-[#88DDFF]" aria-hidden="true" />
+                <Play className="h-2.5 w-2.5 fill-current text-brand" aria-hidden="true" />
                 Run
               </button>
             </div>
@@ -376,22 +376,22 @@ export function LiveLabIde() {
           {/* B. Split View: Code Editor (Left 58%) + Live Terminal (Right 42%) */}
           <div className="grid md:grid-cols-[1.38fr_1fr]">
             {/* Left Code Editor */}
-            <div className="relative min-h-[260px] bg-[#0B0F19]/92 p-4 font-mono text-[11.5px] leading-[1.7] sm:min-h-[290px] sm:text-[12px]">
-              {/* Live Moving Cyan Cursor Dot */}
+            <div className="relative min-h-[260px] bg-navy/95 p-4 font-mono text-[11.5px] leading-[1.7] sm:min-h-[290px] sm:text-[12px]">
+              {/* Live Moving Cursor Dot */}
               <span
                 aria-hidden="true"
-                className="pointer-events-none absolute h-2 w-2 rounded-full bg-[#88DDFF] shadow-[0_0_12px_2px_rgba(136,221,255,0.65)] transition-all duration-700 ease-out"
+                className="pointer-events-none absolute h-2 w-2 rounded-full bg-brand text-primary-foreground shadow-[0_0_12px_2px_rgba(240,138,60,0.65)] transition-all duration-700 ease-out"
                 style={{ top: `${ghostCursor.top}px`, left: `${ghostCursor.left}px`, opacity: 0.72 }}
               />
 
               {/* AI Copilot Suggestion Floating Glass Bubble */}
               <div
                 aria-live="polite"
-                className={`pointer-events-none absolute bottom-4 right-3 z-10 flex items-center gap-1.5 rounded-xl border border-[#88DDFF]/30 bg-[#131A2A]/95 px-3 py-1.5 text-[11px] text-[#F8FAFC] shadow-[0_8px_24px_rgba(0,0,0,0.45)] backdrop-blur-md transition-all duration-300 ${
+                className={`pointer-events-none absolute bottom-4 right-3 z-10 flex items-center gap-1.5 rounded-xl border border-brand/35 bg-navy-soft/95 px-3 py-1.5 text-[11px] text-on-dark shadow-[0_8px_24px_rgba(0,0,0,0.45)] backdrop-blur-md transition-all duration-300 ${
                   showCopilot ? "translate-y-0 opacity-100" : "translate-y-2 opacity-0"
                 }`}
               >
-                <Sparkles className="h-3 w-3 shrink-0 text-[#88DDFF]" aria-hidden="true" />
+                <Sparkles className="h-3 w-3 shrink-0 text-brand" aria-hidden="true" />
                 <span className="font-sans">AI Suggestion: Optimize for cost</span>
               </div>
 
@@ -402,7 +402,7 @@ export function LiveLabIde() {
                     idx === renderedCodeLines.length - 1 || (isCodeDone && idx === CODE_LINES.length - 1);
                   return (
                     <div key={idx} className="flex items-baseline gap-3 whitespace-pre">
-                      <span className="w-5 select-none text-right text-[10.5px] text-[#94A3B8]/35">
+                      <span className="w-5 select-none text-right text-[10.5px] text-on-dark-muted/45">
                         {String(idx + 1).padStart(2, "0")}
                       </span>
                       <span className="min-h-[1.25em]">
@@ -410,7 +410,7 @@ export function LiveLabIde() {
                         {isActiveLine && (
                           <span
                             aria-hidden="true"
-                            className="ml-0.5 inline-block h-[13px] w-[6px] translate-y-[2px] animate-[pulse_1s_steps(2,end)_infinite] bg-[#88DDFF]"
+                            className="ml-0.5 inline-block h-[13px] w-[6px] translate-y-[2px] animate-[pulse_1s_steps(2,end)_infinite] bg-brand text-primary-foreground"
                           />
                         )}
                       </span>
@@ -422,30 +422,30 @@ export function LiveLabIde() {
 
             {/* Right Live Terminal */}
             <div
-              className={`flex min-h-[230px] flex-col border-t border-white/[0.07] bg-[#0A0E19]/85 p-4 font-mono text-[11.5px] leading-[1.65] transition-colors duration-200 md:border-l md:border-t-0 sm:min-h-[290px] ${
-                termFlash ? "bg-[#88DDFF]/10" : ""
+              className={`flex min-h-[230px] flex-col border-t border-navy-soft bg-navy p-4 font-mono text-[11.5px] leading-[1.65] transition-colors duration-200 md:border-l md:border-t-0 sm:min-h-[290px] ${
+                termFlash ? "bg-brand/15" : ""
               }`}
             >
-              <div className="mb-2.5 flex items-center justify-between border-b border-white/[0.06] pb-2 text-[10px] uppercase tracking-[0.16em] text-[#94A3B8]/70">
+              <div className="mb-2.5 flex items-center justify-between border-b border-navy-soft pb-2 text-[10px] uppercase tracking-[0.16em] text-on-dark-muted/75">
                 <span>Live Output</span>
                 <span>{isValidated ? "Ready" : isCodeDone ? "Deploying" : "Standby"}</span>
               </div>
 
               <div ref={terminalScrollRef} className="flex-1 space-y-1.5 overflow-y-auto pr-1">
                 {visibleTerminalLines.length === 0 ? (
-                  <p className="text-[#94A3B8]/50">Waiting for deployment script...</p>
+                  <p className="text-on-dark-muted/55">Waiting for deployment script...</p>
                 ) : (
                   visibleTerminalLines.map((line, i) => (
                     <div
                       key={`${line.text}-${i}`}
                       className={
                         line.kind === "validated"
-                          ? "pt-1 font-semibold text-[#88DDFF] drop-shadow-[0_0_12px_rgba(136,221,255,0.45)]"
+                          ? "pt-1 font-semibold text-brand drop-shadow-[0_0_12px_rgba(240,138,60,0.45)]"
                           : line.kind === "cmd"
-                            ? "text-[#F8FAFC]"
+                            ? "text-on-dark"
                             : line.kind === "wait"
-                              ? "text-[#94A3B8]"
-                              : "text-[#94A3B8]"
+                              ? "text-on-dark-muted"
+                              : "text-on-dark-muted"
                       }
                     >
                       {line.text.startsWith("✓") ? (

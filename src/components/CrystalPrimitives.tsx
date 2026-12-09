@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ReactNode } from "react";
+﻿import { useEffect, useRef, useState, type ReactNode } from "react";
 
 type TiltVariant = "dark" | "light";
 
@@ -55,8 +55,8 @@ export function HoloTiltCard({
           opacity: glare.opacity,
           background:
             variant === "light"
-              ? `radial-gradient(circle 220px at ${glare.x}% ${glare.y}%, rgba(136, 221, 255, 0.14), rgba(165, 156, 255, 0.08) 45%, transparent 72%)`
-              : `radial-gradient(circle 240px at ${glare.x}% ${glare.y}%, rgba(136, 221, 255, 0.12), rgba(165, 156, 255, 0.08) 45%, transparent 72%)`,
+              ? `radial-gradient(circle 220px at ${glare.x}% ${glare.y}%, color-mix(in oklab, var(--brand) 16%, transparent), color-mix(in oklab, var(--nebula) 10%, transparent) 45%, transparent 72%)`
+              : `radial-gradient(circle 240px at ${glare.x}% ${glare.y}%, color-mix(in oklab, var(--brand) 14%, transparent), color-mix(in oklab, var(--nebula) 10%, transparent) 45%, transparent 72%)`,
         }}
       />
       {children}
@@ -112,8 +112,8 @@ export function RevealSection({ children, className = "" }: { children: ReactNod
  * Delicate 2-color Cyan-to-Periwinkle SVG wave divider between Midnight Slate (#0B0F19) and Pearl Titanium (#F4F6F9).
  */
 export function WaveDivider({ from, to }: { from: "dark" | "light"; to: "dark" | "light" }) {
-  const bg = from === "dark" ? "#0B0F19" : "#F4F6F9";
-  const fill = to === "dark" ? "#0B0F19" : "#F4F6F9";
+  const bg = from === "dark" ? "var(--background)" : "var(--secondary)";
+  const fill = to === "dark" ? "var(--background)" : "var(--secondary)";
   const gradId = `wave-stroke-${from}-${to}`;
 
   return (
@@ -121,8 +121,8 @@ export function WaveDivider({ from, to }: { from: "dark" | "light"; to: "dark" |
       <svg viewBox="0 0 1440 80" preserveAspectRatio="none" className="h-full w-full">
         <defs>
           <linearGradient id={gradId} x1="0%" y1="0%" x2="100%" y2="0%">
-            <stop offset="0%" stopColor="#88DDFF" stopOpacity="0.45" />
-            <stop offset="100%" stopColor="#A59CFF" stopOpacity="0.45" />
+            <stop offset="0%" stopColor="var(--nebula)" stopOpacity="0.5" />
+            <stop offset="100%" stopColor="var(--brand)" stopOpacity="0.5" />
           </linearGradient>
         </defs>
         <path d="M0,48 C360,4 1080,84 1440,28 L1440,80 L0,80 Z" fill={fill} />
@@ -215,7 +215,7 @@ export function HudStatPanel({
             cy="40"
             r={38}
             fill="none"
-            stroke="rgba(136, 221, 255, 0.25)"
+            stroke="color-mix(in oklab, var(--brand) 35%, transparent)"
             strokeWidth="1"
             strokeDasharray="16 44"
             strokeLinecap="round"
@@ -224,11 +224,11 @@ export function HudStatPanel({
         <svg viewBox="0 0 80 80" className="h-full w-full -rotate-90">
           <defs>
             <linearGradient id={`hud-arc-${value.replace(/\W/g, "")}`} x1="0%" y1="0%" x2="100%" y2="100%">
-              <stop offset="0%" stopColor="#88DDFF" />
-              <stop offset="100%" stopColor="#A59CFF" />
+              <stop offset="0%" stopColor="var(--brand)" />
+              <stop offset="100%" stopColor="var(--nebula)" />
             </linearGradient>
           </defs>
-          <circle cx="40" cy="40" r={radius} fill="none" stroke="rgba(255,255,255,0.06)" strokeWidth="2" />
+          <circle cx="40" cy="40" r={radius} fill="none" stroke="color-mix(in oklab, var(--border) 65%, transparent)" strokeWidth="2" />
           <circle
             cx="40"
             cy="40"
@@ -242,10 +242,10 @@ export function HudStatPanel({
             style={{ transition: "stroke-dashoffset 1100ms cubic-bezier(0.22, 1, 0.36, 1)" }}
           />
         </svg>
-        <span className="hud-glow-num absolute font-mono text-lg font-semibold text-[#F8FAFC]">{display}</span>
+        <span className="hud-glow-num absolute font-mono text-lg font-semibold text-heading">{display}</span>
       </div>
 
-      <p className="mt-3 font-mono text-xs leading-relaxed text-[#94A3B8]">{label}</p>
+      <p className="mt-3 font-mono text-xs leading-relaxed text-muted-foreground">{label}</p>
     </div>
   );
 }

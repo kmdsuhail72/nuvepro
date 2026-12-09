@@ -9,6 +9,7 @@ import { SectorLandingPage } from "./components/SectorLandingPage";
 import { SolutionLandingPage } from "./components/SolutionLandingPage";
 import { SolutionsHubPage } from "./components/SolutionsHubPage";
 import { NuveproChatbot } from "./components/NuveproChatbot";
+import { AppearanceSwitch } from "./components/AppearanceSwitch";
 import { EDTECH_PAGE_CONFIG, ITS_PAGE_CONFIG } from "./data/sectorPagesData";
 import { SOLUTION_PAGES } from "./data/solutionPagesData";
 import { useNuveproRoute, type SolutionPageKey } from "./lib/router";
@@ -21,7 +22,7 @@ export function App() {
   const { page } = useNuveproRoute();
 
   return (
-    <div className="min-h-screen bg-[#0B0F19] text-[#F8FAFC]">
+    <div className="min-h-screen bg-background text-foreground">
       <Navbar activePage={page} />
       {page === "solutions" ? (
         <SolutionsHubPage />
@@ -42,6 +43,7 @@ export function App() {
         </main>
       )}
       <FooterSection />
+      <AppearanceSwitch />
       <NuveproChatbot />
     </div>
   );

@@ -34,22 +34,22 @@ function InlineDemoForm({ onSubmitted }: { onSubmitted: (summary: string) => voi
 
   if (done) {
     return (
-      <div className="mt-3 flex items-center gap-2 rounded-xl border border-[#88DDFF]/35 bg-[#88DDFF]/10 px-3 py-2.5 text-xs text-[#88DDFF]">
-        <CheckCircle2 className="h-4 w-4 shrink-0 text-[#88DDFF]" />
+      <div className="mt-3 flex items-center gap-2 rounded-xl border border-brand/35 bg-brand/10 px-3 py-2.5 text-xs text-brand-deep">
+        <CheckCircle2 className="h-4 w-4 shrink-0 text-brand-deep" />
         <span>Details ready! Continue on Nuvepro&rsquo;s demo calendar below to lock in your slot.</span>
       </div>
     );
   }
 
   return (
-    <form onSubmit={handleSubmit} className="mt-3 grid gap-2 rounded-2xl border border-white/10 bg-[#0B0F19]/90 p-3">
+    <form onSubmit={handleSubmit} className="mt-3 grid gap-2 rounded-2xl border border-border bg-background/90 p-3">
       <input
         type="text"
         required
         placeholder="Your name"
         value={name}
         onChange={(e) => setName(e.target.value)}
-        className="rounded-lg border border-white/10 bg-white/[0.04] px-3 py-2 text-xs text-[#F8FAFC] placeholder:text-[#94A3B8]/70 focus:border-[#88DDFF]/60 focus:outline-none"
+        className="rounded-lg border border-border bg-secondary/70 px-3 py-2 text-xs text-heading placeholder:text-muted-foreground/70 focus:border-brand/60 focus:outline-none"
       />
       <input
         type="email"
@@ -57,19 +57,19 @@ function InlineDemoForm({ onSubmitted }: { onSubmitted: (summary: string) => voi
         placeholder="Work email"
         value={email}
         onChange={(e) => setEmail(e.target.value)}
-        className="rounded-lg border border-white/10 bg-white/[0.04] px-3 py-2 text-xs text-[#F8FAFC] placeholder:text-[#94A3B8]/70 focus:border-[#88DDFF]/60 focus:outline-none"
+        className="rounded-lg border border-border bg-secondary/70 px-3 py-2 text-xs text-heading placeholder:text-muted-foreground/70 focus:border-brand/60 focus:outline-none"
       />
       <input
         type="text"
         placeholder="Company (optional)"
         value={company}
         onChange={(e) => setCompany(e.target.value)}
-        className="rounded-lg border border-white/10 bg-white/[0.04] px-3 py-2 text-xs text-[#F8FAFC] placeholder:text-[#94A3B8]/70 focus:border-[#88DDFF]/60 focus:outline-none"
+        className="rounded-lg border border-border bg-secondary/70 px-3 py-2 text-xs text-heading placeholder:text-muted-foreground/70 focus:border-brand/60 focus:outline-none"
       />
       <select
         value={focus}
         onChange={(e) => setFocus(e.target.value)}
-        className="rounded-lg border border-white/10 bg-[#0B0F19] px-3 py-2 text-xs text-[#F8FAFC] focus:border-[#88DDFF]/60 focus:outline-none"
+        className="rounded-lg border border-border bg-background px-3 py-2 text-xs text-heading focus:border-brand/60 focus:outline-none"
       >
         <option>14-Day AI Bootcamp Pilot</option>
         <option>Schedule a Readiness Demo</option>
@@ -140,14 +140,14 @@ export function NuveproChatbot() {
           className="crystal-glass flex h-[540px] max-h-[82vh] w-[calc(100vw-2.5rem)] max-w-[400px] flex-col overflow-hidden rounded-3xl"
         >
           {/* Header */}
-          <div className="flex items-center justify-between border-b border-white/10 bg-[#0B0F19]/92 px-4 py-3.5">
+          <div className="flex items-center justify-between border-b border-border bg-background/92 px-4 py-3.5">
             <div className="flex items-center gap-2.5">
-              <span className="flex h-8 w-8 items-center justify-center rounded-full border border-[#88DDFF]/30 bg-white/[0.04]">
-                <span className="h-2 w-2 rounded-full bg-[#88DDFF]" />
+              <span className="flex h-8 w-8 items-center justify-center rounded-full border border-brand/30 bg-secondary/70">
+                <span className="h-2 w-2 rounded-full bg-brand text-primary-foreground" />
               </span>
               <div>
-                <p className="font-display text-sm font-medium text-[#F8FAFC]">Nuvepro AI Assistant</p>
-                <p className="font-mono text-[10px] font-medium uppercase tracking-wider text-[#94A3B8]">
+                <p className="font-display text-sm font-medium text-heading">Nuvepro AI Assistant</p>
+                <p className="font-mono text-[10px] font-medium uppercase tracking-wider text-muted-foreground">
                   Luminous Readiness Concierge
                 </p>
               </div>
@@ -158,7 +158,7 @@ export function NuveproChatbot() {
                 onClick={resetChat}
                 aria-label="Reset conversation"
                 title="Reset conversation"
-                className="flex h-8 w-8 items-center justify-center rounded-lg text-[#94A3B8] transition hover:bg-white/5 hover:text-[#F8FAFC]"
+                className="flex h-8 w-8 items-center justify-center rounded-lg text-muted-foreground transition hover:bg-secondary/70 hover:text-heading"
               >
                 <RotateCcw className="h-4 w-4" />
               </button>
@@ -166,7 +166,7 @@ export function NuveproChatbot() {
                 type="button"
                 onClick={() => setOpen(false)}
                 aria-label="Close chatbot"
-                className="flex h-8 w-8 items-center justify-center rounded-lg text-[#94A3B8] transition hover:bg-white/5 hover:text-[#F8FAFC]"
+                className="flex h-8 w-8 items-center justify-center rounded-lg text-muted-foreground transition hover:bg-secondary/70 hover:text-heading"
               >
                 <X className="h-4 w-4" />
               </button>
@@ -174,23 +174,23 @@ export function NuveproChatbot() {
           </div>
 
           {/* Messages */}
-          <div ref={scrollRef} className="flex-1 space-y-3.5 overflow-y-auto bg-[#0B0F19]/75 px-4 py-4">
+          <div ref={scrollRef} className="flex-1 space-y-3.5 overflow-y-auto bg-background/75 px-4 py-4">
             {messages.map((m) => (
               <div key={m.id} className={`flex ${m.sender === "user" ? "justify-end" : "justify-start"}`}>
                 <div
                   className={`max-w-[88%] rounded-2xl px-3.5 py-3 text-xs leading-relaxed sm:text-[13px] ${
                     m.sender === "user"
-                      ? "bg-[#F8FAFC] font-medium text-[#1E293B]"
-                      : "border border-white/10 bg-white/[0.04] text-[#F8FAFC]"
+                      ? "bg-heading font-medium text-heading"
+                      : "border border-border bg-secondary/70 text-heading"
                   }`}
                 >
                   <p>{m.text}</p>
 
                   {m.bullets && (
-                    <ul className="mt-2.5 space-y-1.5 border-t border-white/10 pt-2.5 text-xs text-[#94A3B8]">
+                    <ul className="mt-2.5 space-y-1.5 border-t border-border pt-2.5 text-xs text-muted-foreground">
                       {m.bullets.map((b) => (
                         <li key={b} className="flex items-start gap-2">
-                          <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#88DDFF]" />
+                          <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-brand text-primary-foreground" />
                           <span>{b}</span>
                         </li>
                       ))}
@@ -230,7 +230,7 @@ export function NuveproChatbot() {
                                   navigateTo(act.href);
                                 },
                               })}
-                          className="inline-flex items-center gap-1 rounded-full border border-[#88DDFF]/35 bg-[#88DDFF]/10 px-3 py-1 font-mono text-[11px] font-medium text-[#88DDFF] transition hover:bg-[#88DDFF]/20"
+                          className="inline-flex items-center gap-1 rounded-full border border-brand/35 bg-brand/10 px-3 py-1 font-mono text-[11px] font-medium text-brand-deep transition hover:bg-brand/20"
                         >
                           {act.label}
                           <ArrowUpRight className="h-3 w-3" />
@@ -244,7 +244,7 @@ export function NuveproChatbot() {
 
             {typing && (
               <div className="flex justify-start">
-                <div className="rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-2.5 font-mono text-[11px] text-[#88DDFF]">
+                <div className="rounded-2xl border border-border bg-secondary/70 px-4 py-2.5 font-mono text-[11px] text-brand-deep">
                   Synthesizing response...
                 </div>
               </div>
@@ -252,13 +252,13 @@ export function NuveproChatbot() {
           </div>
 
           {/* Quick Prompt Chips */}
-          <div className="flex gap-1.5 overflow-x-auto border-t border-white/10 bg-[#0B0F19]/92 px-3 py-2">
+          <div className="flex gap-1.5 overflow-x-auto border-t border-border bg-background/92 px-3 py-2">
             {QUICK_PROMPTS.map((q) => (
               <button
                 key={q}
                 type="button"
                 onClick={() => sendPrompt(q)}
-                className="shrink-0 rounded-full border border-white/12 bg-white/[0.04] px-3 py-1 font-mono text-[10px] font-medium text-[#94A3B8] transition hover:border-[#88DDFF]/45 hover:text-[#F8FAFC]"
+                className="shrink-0 rounded-full border border-border2 bg-secondary/70 px-3 py-1 font-mono text-[10px] font-medium text-muted-foreground transition hover:border-brand/45 hover:text-heading"
               >
                 {q}
               </button>
@@ -271,14 +271,14 @@ export function NuveproChatbot() {
               e.preventDefault();
               sendPrompt(input);
             }}
-            className="flex items-center gap-2 border-t border-white/10 bg-[#0B0F19] px-3 py-2.5"
+            className="flex items-center gap-2 border-t border-border bg-background px-3 py-2.5"
           >
             <input
               type="text"
               value={input}
               onChange={(e) => setInput(e.target.value)}
               placeholder="Ask about AI Bootcamp, Sandboxes, or Demo..."
-              className="flex-1 bg-transparent px-2 py-1.5 text-xs text-[#F8FAFC] placeholder:text-[#94A3B8]/70 focus:outline-none sm:text-sm"
+              className="flex-1 bg-transparent px-2 py-1.5 text-xs text-heading placeholder:text-muted-foreground/70 focus:outline-none sm:text-sm"
             />
             <button
               type="submit"
@@ -298,16 +298,16 @@ export function NuveproChatbot() {
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
         aria-label={open ? "Close Nuvepro AI Chatbot" : "Open Nuvepro AI Chatbot"}
-        className="btn-ai-pill flex items-center gap-2.5 rounded-full px-5 py-3 text-sm font-medium text-[#F8FAFC]"
+        className="btn-ai-pill flex items-center gap-2.5 rounded-full px-5 py-3 text-sm font-medium text-heading"
       >
         {open ? (
           <>
-            <X className="h-4 w-4 text-[#94A3B8]" />
+            <X className="h-4 w-4 text-muted-foreground" />
             <span className="font-display tracking-[-0.01em]">Close Chat</span>
           </>
         ) : (
           <>
-            <span className="h-1.5 w-1.5 rounded-full bg-[#88DDFF]" aria-hidden="true" />
+            <span className="h-1.5 w-1.5 rounded-full bg-brand text-primary-foreground" aria-hidden="true" />
             <span className="font-display tracking-[-0.01em]">Ask Nuvepro AI</span>
           </>
         )}

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useRef, useState } from "react";
+﻿import { useCallback, useEffect, useRef, useState } from "react";
 import { ArrowRight, ChevronDown } from "lucide-react";
 import { NAV_DROPDOWNS } from "../data/nuveproData";
 import { navigateTo, type NuveproPage } from "../lib/router";
@@ -8,17 +8,17 @@ const NAV_ITEMS = ORDERED_NAV_LABELS.map((label) => NAV_DROPDOWNS.find((g) => g.
 
 function NuveproLogoSvg() {
   return (
-    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
       <path
         d="M12 2L20.5 7V17L12 22L3.5 17V7L12 2Z"
-        stroke="#F8FAFC"
-        strokeWidth="1.6"
+        stroke="var(--nebula)"
+        strokeWidth="1.75"
         strokeLinejoin="round"
       />
       <path
         d="M8.5 15.5V8.5L15.5 15.5V8.5"
-        stroke="#88DDFF"
-        strokeWidth="1.6"
+        stroke="var(--brand)"
+        strokeWidth="1.85"
         strokeLinecap="round"
         strokeLinejoin="round"
       />
@@ -240,7 +240,7 @@ export function Navbar({ activePage = "home" }: { activePage?: NuveproPage }) {
             aria-label="Nuvepro home"
           >
             <NuveproLogoSvg />
-            <span className="font-display text-[17px] font-medium leading-none tracking-[-0.015em] text-[#F8FAFC]">
+            <span className="font-display text-[17px] font-bold leading-none tracking-tight text-heading">
               nuvepro
             </span>
           </a>
@@ -368,12 +368,12 @@ export function Navbar({ activePage = "home" }: { activePage?: NuveproPage }) {
                     type="button"
                     aria-expanded={expanded}
                     onClick={() => setMobileAccordion(expanded ? null : group.label)}
-                    className="flex w-full items-center justify-between py-5 text-left font-['Inter'] text-[20px] font-medium text-[#F8FAFC]"
+                    className="flex w-full items-center justify-between py-5 text-left text-[20px] font-semibold text-heading"
                   >
                     <span>{group.label}</span>
                     <ChevronDown
-                      className={`h-5 w-5 text-[#94A3B8] transition-transform duration-200 ${
-                        expanded ? "rotate-180 text-[#88DDFF]" : ""
+                      className={`h-5 w-5 text-muted-foreground transition-transform duration-200 ${
+                        expanded ? "rotate-180 text-brand" : ""
                       }`}
                       aria-hidden="true"
                     />
@@ -398,7 +398,7 @@ export function Navbar({ activePage = "home" }: { activePage?: NuveproPage }) {
                                 }
                               }}
                               {...(item.external ? { target: "_blank", rel: "noreferrer" } : {})}
-                              className="block rounded-lg px-3 py-2.5 font-['Inter'] text-sm text-[#94A3B8] hover:bg-white/5 hover:text-[#F8FAFC]"
+                              className="block rounded-lg px-3 py-2.5 text-sm text-muted-foreground hover:bg-accent hover:text-heading"
                             >
                               {item.label}
                             </a>
@@ -417,10 +417,10 @@ export function Navbar({ activePage = "home" }: { activePage?: NuveproPage }) {
             target="_blank"
             rel="noreferrer"
             onClick={() => setMobileOpen(false)}
-            className="mt-6 flex h-[50px] w-full items-center justify-center gap-2 rounded-full border border-[#88DDFF]/50 bg-white/[0.04] font-['Inter'] text-base font-medium text-[#F8FAFC] transition hover:bg-[#88DDFF]/10"
+            className="btn-holo-primary mt-6 flex h-[50px] w-full items-center justify-center gap-2 rounded-full text-base"
           >
             <span>Launch Your AI Pilot</span>
-            <ArrowRight className="h-4 w-4 text-[#88DDFF]" aria-hidden="true" />
+            <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </a>
         </div>
       )}
