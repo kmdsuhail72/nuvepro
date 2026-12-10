@@ -128,7 +128,7 @@ export function SolutionLandingPage({ config }: { config: SolutionPageConfig }) 
                     </div>
                   ))}
                 </div>
-                <div className="flex items-center gap-3 rounded-2xl border border-border bg-white/[0.025] px-4 py-3 text-xs text-muted-foreground">
+                <div className="flex items-center gap-3 rounded-2xl border border-border bg-secondary/60 px-4 py-3 text-xs text-muted-foreground">
                   <Layers className="h-4 w-4 shrink-0 text-nebula-light" />
                   <span>{config.telemetryNote}</span>
                 </div>

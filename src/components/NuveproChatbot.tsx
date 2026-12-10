@@ -180,7 +180,7 @@ export function NuveproChatbot() {
                 <div
                   className={`max-w-[88%] rounded-2xl px-3.5 py-3 text-xs leading-relaxed sm:text-[13px] ${
                     m.sender === "user"
-                      ? "bg-heading font-medium text-heading"
+                      ? "bg-brand font-semibold text-primary-foreground shadow-glow"
                       : "border border-border bg-secondary/70 text-heading"
                   }`}
                 >

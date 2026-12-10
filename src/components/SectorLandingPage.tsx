@@ -132,7 +132,7 @@ export function SectorLandingPage({ config }: { config: SectorPageConfig }) {
                       </div>
                     ))}
                   </div>
-                  <div className="flex items-center gap-3 rounded-2xl border border-border bg-white/[0.025] px-4 py-3 text-xs text-muted-foreground">
+                  <div className="flex items-center gap-3 rounded-2xl border border-border bg-secondary/60 px-4 py-3 text-xs text-muted-foreground">
                     <Layers className="h-4 w-4 shrink-0 text-nebula-light" />
                     <span>{config.telemetryNote}</span>
                   </div>
@@ -237,9 +237,9 @@ export function SectorLandingPage({ config }: { config: SectorPageConfig }) {
                   e.preventDefault();
                   navigateTo(`${config.slug}#sector-solutions`);
                 }}
-                className="inline-flex shrink-0 items-center gap-2 self-start rounded-full bg-heading px-6 py-3.5 text-xs font-medium text-heading shadow-[0_12px_28px_-10px_rgba(30,41,59,0.4)] transition hover:-translate-y-0.5 hover:bg-background"
+                className="btn-holo-primary inline-flex shrink-0 items-center gap-2 self-start rounded-full px-6 py-3.5 text-xs font-bold"
               >
-                See How We Enable Project-Readiness <ArrowRight className="h-4 w-4 text-brand-deep" />
+                See How We Enable Project-Readiness <ArrowRight className="h-4 w-4" />
               </a>
             </div>
 

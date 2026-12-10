@@ -94,7 +94,7 @@ export function TestimonialsAndShoutouts() {
                         className={`h-2 rounded-full transition-all duration-300 ${
                           idx === storyIdx
                             ? "w-8 bg-gradient-to-r from-brand to-nebula-light"
-                            : "w-2 bg-white/20 hover:bg-white/40"
+                            : "w-2 bg-heading/25 hover:bg-heading/50"
                         }`}
                       />
                     ))}

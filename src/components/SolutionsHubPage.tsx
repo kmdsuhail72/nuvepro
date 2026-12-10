@@ -149,7 +149,7 @@ export function SolutionsHubPage() {
                     <p className="mt-1 text-xs leading-snug text-muted-foreground">Enterprise-Aligned Skill Paths</p>
                   </div>
                 </div>
-                <div className="flex items-center gap-3 rounded-2xl border border-border bg-white/[0.025] px-4 py-3 text-xs text-muted-foreground">
+                <div className="flex items-center gap-3 rounded-2xl border border-border bg-secondary/60 px-4 py-3 text-xs text-muted-foreground">
                   <Layers className="h-4 w-4 shrink-0 text-nebula-light" />
                   <span>Upskilling + Skill Validation + CLASS Cohort Sandboxes unified in one platform.</span>
                 </div>
@@ -179,7 +179,7 @@ export function SolutionsHubPage() {
               <div
                 role="tablist"
                 aria-label="Filter solutions by category"
-                className="inline-flex flex-wrap rounded-full border border-heading/10 bg-white p-1 shadow-sm"
+                className="inline-flex flex-wrap rounded-full border border-border bg-card p-1 shadow-sm"
               >
                 {(
                   [
@@ -195,8 +195,8 @@ export function SolutionsHubPage() {
                     role="tab"
                     aria-selected={category === tab.id}
                     onClick={() => setCategory(tab.id)}
-                    className={`rounded-full px-4 py-2 text-xs font-medium transition ${
-                      category === tab.id ? "bg-background text-heading" : "text-muted-foreground hover:text-heading"
+                    className={`rounded-full px-4 py-2 text-xs font-semibold transition ${
+                      category === tab.id ? "bg-brand text-primary-foreground" : "text-muted-foreground hover:text-heading"
                     }`}
                   >
                     {tab.label}
@@ -208,7 +208,7 @@ export function SolutionsHubPage() {
                 href="https://s5.nuvepro.com/press-releases/"
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full border border-heading/15 bg-white px-4 py-2.5 font-mono text-xs font-medium text-heading transition hover:border-brand"
+                className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-2.5 font-mono text-xs font-medium text-heading transition hover:border-brand"
               >
                 <Newspaper className="h-4 w-4 text-brand-deep" />
                 Nuvepro in the News

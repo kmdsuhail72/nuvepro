@@ -180,7 +180,7 @@ export function OutcomesAndEcosystem() {
                   {TECHNOLOGIES.map((tech) => (
                     <span
                       key={tech}
-                      className="rounded-xl border border-heading/10 bg-white/90 px-3.5 py-2 text-xs font-medium text-heading"
+                      className="rounded-xl border border-border bg-secondary/85 px-3.5 py-2 text-xs font-medium text-heading"
                     >
                       {tech}
                     </span>
