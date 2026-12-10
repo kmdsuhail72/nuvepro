@@ -1,5 +1,6 @@
 import { ArrowRight, Award, CheckCircle2, Cpu, ShieldCheck, Star } from "lucide-react";
 import { COMPLIANCE_ITEMS, ENTERPRISE_OUTCOMES, INTEGRATIONS, TECHNOLOGIES } from "../data/nuveproData";
+import { CONTACT_PATH, navigateTo } from "../lib/router";
 import { HoloTiltCard, RevealSection, WaveDivider } from "./CrystalPrimitives";
 
 export function OutcomesAndEcosystem() {
@@ -66,12 +67,14 @@ export function OutcomesAndEcosystem() {
                 maximizing ROI from training, ensuring readiness, and delivering projects at scale.
               </p>
               <a
-                href="https://s5.nuvepro.com/contact-us/"
-                target="_blank"
-                rel="noreferrer"
-                className="mt-8 inline-flex items-center gap-2 rounded-full bg-heading px-7 py-3.5 text-sm font-medium text-heading shadow-[0_12px_28px_-10px_rgba(30,41,59,0.45)] transition hover:-translate-y-0.5 hover:bg-background"
+                href={CONTACT_PATH}
+                onClick={(e) => {
+                  e.preventDefault();
+                  navigateTo(CONTACT_PATH);
+                }}
+                className="btn-holo-primary mt-8 inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-bold"
               >
-                Check How Our Solutions Can Help You <ArrowRight className="h-4 w-4 text-brand-deep" />
+                Check How Our Solutions Can Help You <ArrowRight className="h-4 w-4" />
               </a>
             </div>
 
@@ -120,7 +123,7 @@ export function OutcomesAndEcosystem() {
                     {COMPLIANCE_ITEMS.map((c) => (
                       <li
                         key={c}
-                        className="rounded-xl border border-heading/10 bg-white/85 px-4 py-3 text-xs font-medium text-heading"
+                        className="rounded-xl border border-border bg-secondary/85 px-4 py-3 text-xs font-medium text-heading"
                       >
                         {c}
                       </li>
@@ -142,17 +145,19 @@ export function OutcomesAndEcosystem() {
                     {INTEGRATIONS.map((name) => (
                       <span
                         key={name}
-                        className="rounded-full border border-nebula-light/30 bg-white/90 px-3.5 py-1.5 text-xs font-medium text-heading"
+                        className="rounded-full border border-border bg-secondary/85 px-3.5 py-1.5 text-xs font-medium text-heading"
                       >
                         {name}
                       </span>
                     ))}
                   </div>
                   <a
-                    href="https://s5.nuvepro.com/contact-us/"
-                    target="_blank"
-                    rel="noreferrer"
-                    className="mt-6 inline-flex items-center gap-2 text-sm font-medium text-brand-deep hover:text-heading"
+                    href={CONTACT_PATH}
+                    onClick={(e) => {
+                      e.preventDefault();
+                      navigateTo(CONTACT_PATH);
+                    }}
+                    className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-brand-deep transition hover:text-brand"
                   >
                     Contact Us <ArrowRight className="h-4 w-4" />
                   </a>

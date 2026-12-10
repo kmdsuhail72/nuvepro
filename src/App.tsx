@@ -10,6 +10,7 @@ import { SolutionLandingPage } from "./components/SolutionLandingPage";
 import { SolutionsHubPage } from "./components/SolutionsHubPage";
 import { NuveproChatbot } from "./components/NuveproChatbot";
 import { AppearanceSwitch } from "./components/AppearanceSwitch";
+import { ContactPage } from "./components/ContactPage";
 import { EDTECH_PAGE_CONFIG, ITS_PAGE_CONFIG } from "./data/sectorPagesData";
 import { SOLUTION_PAGES } from "./data/solutionPagesData";
 import { useNuveproRoute, type SolutionPageKey } from "./lib/router";
@@ -26,6 +27,8 @@ export function App() {
       <Navbar activePage={page} />
       {page === "solutions" ? (
         <SolutionsHubPage />
+      ) : page === "contact" ? (
+        <ContactPage />
       ) : page === "edtech" ? (
         <SectorLandingPage config={EDTECH_PAGE_CONFIG} />
       ) : page === "its" ? (

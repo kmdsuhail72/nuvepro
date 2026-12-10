@@ -1,7 +1,7 @@
-﻿import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { ArrowRight, ChevronDown } from "lucide-react";
 import { NAV_DROPDOWNS } from "../data/nuveproData";
-import { navigateTo, type NuveproPage } from "../lib/router";
+import { CONTACT_PATH, navigateTo, type NuveproPage } from "../lib/router";
 
 const ORDERED_NAV_LABELS = ["Products", "Solutions", "Resources", "We Cater To"] as const;
 const NAV_ITEMS = ORDERED_NAV_LABELS.map((label) => NAV_DROPDOWNS.find((g) => g.label === label)!).filter(Boolean);
@@ -319,9 +319,12 @@ export function Navbar({ activePage = "home" }: { activePage?: NuveproPage }) {
           {/* Right Action Cluster */}
           <div className="nav-actions">
             <a
-              href="https://s5.nuvepro.com/contact-us/"
-              target="_blank"
-              rel="noreferrer"
+              href={CONTACT_PATH}
+              onClick={(e) => {
+                e.preventDefault();
+                setOpenDropdown(null);
+                navigateTo(CONTACT_PATH);
+              }}
               className="nav-cta"
             >
               <span>Launch Your AI Pilot</span>
@@ -413,10 +416,12 @@ export function Navbar({ activePage = "home" }: { activePage?: NuveproPage }) {
           </div>
 
           <a
-            href="https://s5.nuvepro.com/contact-us/"
-            target="_blank"
-            rel="noreferrer"
-            onClick={() => setMobileOpen(false)}
+            href={CONTACT_PATH}
+            onClick={(e) => {
+              e.preventDefault();
+              setMobileOpen(false);
+              navigateTo(CONTACT_PATH);
+            }}
             className="btn-holo-primary mt-6 flex h-[50px] w-full items-center justify-center gap-2 rounded-full text-base"
           >
             <span>Launch Your AI Pilot</span>

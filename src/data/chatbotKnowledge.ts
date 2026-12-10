@@ -49,7 +49,7 @@ const RULES: IntentRule[] = [
       showDemoForm: true,
       actions: [
         { label: "Book Demo on Nuvepro", href: "https://s5.nuvepro.com/demo/", external: true },
-        { label: "Contact Us", href: "https://s5.nuvepro.com/contact-us/", external: true },
+        { label: "Contact Us", href: "/contact-us/" },
       ],
     }),
   },
@@ -60,7 +60,7 @@ const RULES: IntentRule[] = [
       bullets: BOOTCAMP_PILLARS.map((p) => `${p.title} — ${p.description}`),
       actions: [
         { label: "Explore 14-Day Bootcamp", href: "https://nuvepro.ai/bootcamp", external: true },
-        { label: "Launch your AI Pilot", href: "https://s5.nuvepro.com/contact-us/", external: true },
+        { label: "Launch your AI Pilot", href: "/contact-us/" },
       ],
     }),
   },
@@ -93,7 +93,7 @@ const RULES: IntentRule[] = [
     respond: () => ({
       text: `Nuvepro integrates effortlessly with your talent stack (${INTEGRATIONS.slice(0, 6).join(", ")}, and cloud providers) and spans ${TECHNOLOGIES.slice(0, 4).join(", ")}:`,
       bullets: COMPLIANCE_ITEMS,
-      actions: [{ label: "Connect Your Talent Stack", href: "https://s5.nuvepro.com/contact-us/", external: true }],
+      actions: [{ label: "Connect Your Talent Stack", href: "/contact-us/" }],
     }),
   },
   {

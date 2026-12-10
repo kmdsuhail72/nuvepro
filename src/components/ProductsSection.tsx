@@ -1,5 +1,6 @@
 import { ArrowRight, CheckCircle2 } from "lucide-react";
 import { PRODUCTS } from "../data/nuveproData";
+import { CONTACT_PATH, navigateTo } from "../lib/router";
 import { HoloTiltCard, RevealSection } from "./CrystalPrimitives";
 
 /**
@@ -69,9 +70,11 @@ export function ProductsSection() {
             </h2>
           </div>
           <a
-            href="https://s5.nuvepro.com/contact-us/"
-            target="_blank"
-            rel="noreferrer"
+            href={CONTACT_PATH}
+            onClick={(e) => {
+              e.preventDefault();
+              navigateTo(CONTACT_PATH);
+            }}
             className="btn-holo-ghost inline-flex items-center gap-2 self-start rounded-full px-5 py-2.5 text-xs font-medium"
           >
             Contact Us <ArrowRight className="h-3.5 w-3.5 text-brand-deep" />

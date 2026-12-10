@@ -8,14 +8,17 @@ export type SolutionPageKey =
   | "solution-genai"
   | "solution-hackathons";
 
-export type NuveproPage = "home" | "edtech" | "its" | "solutions" | SolutionPageKey;
+export type NuveproPage = "home" | "edtech" | "its" | "solutions" | "contact" | SolutionPageKey;
 
 export const EDTECH_PATH = "/edtechs-and-skilling-providers/";
 export const ITS_PATH = "/its-enterprises/";
 export const SOLUTIONS_PATH = "/solutions/";
+export const CONTACT_PATH = "/contact-us/";
 
 const PATH_TO_PAGE: Record<string, NuveproPage> = {
   "/solutions": "solutions",
+  "/contact-us": "contact",
+  "/contact": "contact",
   "/edtechs-and-skilling-providers": "edtech",
   "/hands-on-labs-for-edtech-platforms": "edtech",
   "/its-enterprises": "its",
@@ -37,6 +40,7 @@ const PATH_TO_PAGE: Record<string, NuveproPage> = {
 const PAGE_TITLES: Record<NuveproPage, string> = {
   home: "Nuvepro — AI-Powered Project Readiness & Hands-On Skill Development",
   solutions: "Solutions | Enterprise Talent & Project Readiness — Nuvepro",
+  contact: "Contact Us | Schedule a Demo or Launch an AI Pilot — Nuvepro",
   edtech: "EdTechs & Skilling Providers | Hands-On Labs & AI Skilling — Nuvepro",
   its: "ITS Enterprises | AI-Powered Skilling for IT Services — Nuvepro",
   "solution-freshers": "Freshers Onboarding Training | Job Readiness for New Graduates — Nuvepro",

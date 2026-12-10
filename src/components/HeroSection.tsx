@@ -1,6 +1,7 @@
-﻿import { useEffect, useRef } from "react";
+import { useEffect, useRef } from "react";
 import { ArrowRight, CheckCircle2, Cpu, Layers, Rocket, Sparkles } from "lucide-react";
 import { BOOTCAMP_PILLARS, IMPACT_METRICS } from "../data/nuveproData";
+import { CONTACT_PATH, navigateTo } from "../lib/router";
 import { HudStatPanel, HoloTiltCard, RevealSection } from "./CrystalPrimitives";
 import { LiveLabIde } from "./LiveLabIde";
 
@@ -105,9 +106,11 @@ export function HeroSection() {
             {/* Dual CTAs: EcoCloud Orange Pill + Outline-Brand Secondary */}
             <div className="mt-9 flex flex-wrap items-center gap-4">
               <a
-                href="https://s5.nuvepro.com/contact-us/"
-                target="_blank"
-                rel="noreferrer"
+                href={CONTACT_PATH}
+                onClick={(e) => {
+                  e.preventDefault();
+                  navigateTo(CONTACT_PATH);
+                }}
                 className="btn-holo-primary inline-flex items-center gap-2 rounded-full px-7 py-3.5 text-sm font-bold"
               >
                 Launch Your AI Pilot <ArrowRight className="h-4 w-4" />

@@ -320,7 +320,7 @@ export const FOOTER_COLUMNS = [
     links: [
       { label: "All Solutions", href: "/solutions/" },
       { label: "About Us", href: "https://s5.nuvepro.com/about-us/" },
-      { label: "Contact Us", href: "https://s5.nuvepro.com/contact-us/" },
+      { label: "Contact Us", href: "/contact-us/" },
     ],
   },
   {
