@@ -26,6 +26,7 @@ export type SolutionPageConfig = {
   slug: string;
   breadcrumb: string;
   eyebrow: string;
+  heroKicker?: string;
   heroPrefix: string;
   heroHighlight: string;
   heroSuffix?: string;
@@ -478,6 +479,7 @@ export const SOLUTION_PAGES: Record<SolutionPageKey, SolutionPageConfig> = {
     slug: "/real-world-readiness-with-hackathons/",
     breadcrumb: "Hackathons",
     eyebrow: "Nuvepro Solutions · Challenge-Based Workforce Readiness",
+    heroKicker: "AI Training Lab & Environments",
     heroPrefix: "Drive Real-World Readiness Through ",
     heroHighlight: "Industry-Aligned Hackathons",
     heroSubtitle: "Bridge the readiness gap with time-bound problem-solving inside preconfigured cloud sandboxes.",

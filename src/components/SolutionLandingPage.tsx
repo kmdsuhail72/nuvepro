@@ -74,7 +74,13 @@ export function SolutionLandingPage({ config }: { config: SolutionPageConfig }) 
                 {config.eyebrow}
               </span>
 
-              <h1 className="mt-6 font-display text-4xl font-medium leading-[1.08] tracking-[-0.025em] text-heading sm:text-5xl lg:text-[58px]">
+              {config.heroKicker && (
+                <p className="mt-5 font-display text-xl font-bold tracking-tight text-brand sm:text-2xl">
+                  {config.heroKicker}
+                </p>
+              )}
+
+              <h1 className={`${config.heroKicker ? "mt-2.5" : "mt-6"} font-display text-4xl font-medium leading-[1.08] tracking-[-0.025em] text-heading sm:text-5xl lg:text-[58px]`}>
                 {config.heroPrefix}
                 <span className="holo-sweep-text font-semibold">{config.heroHighlight}</span>
                 {config.heroSuffix ?? ""}
