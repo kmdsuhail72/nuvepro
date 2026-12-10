@@ -442,7 +442,7 @@ export function SectorLandingPage({ config }: { config: SectorPageConfig }) {
       <section className="relative isolate overflow-hidden border-t border-border bg-background py-28 text-center">
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 -z-20 bg-[radial-gradient(circle_at_50%_50%,rgba(139,92,246,0.34),rgba(240,138,60,0.06)_40%,transparent_72%)]"
+          className="pointer-events-none absolute inset-0 -z-20 bg-[radial-gradient(circle_at_50%_50%,rgba(139,92,246,0.34),rgba(168,85,247,0.06)_40%,transparent_72%)]"
         />
         <div className="pointer-events-none absolute inset-0 -z-10 hidden opacity-85 lg:block" aria-hidden="true">
           {mounted && (

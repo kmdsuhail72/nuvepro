@@ -72,7 +72,7 @@ export function TestimonialsAndShoutouts() {
 
                 <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-t border-border pt-6">
                   <div className="flex items-center gap-4">
-                    <span className="relative flex h-14 w-14 items-center justify-center rounded-full shadow-[0_0_20px_-6px_rgba(240,138,60,0.4)]">
+                    <span className="relative flex h-14 w-14 items-center justify-center rounded-full shadow-[0_0_20px_-6px_rgba(168,85,247,0.4)]">
                       <span aria-hidden="true" className="conic-ring-spin absolute inset-0 rounded-full opacity-80" />
                       <span className="relative flex h-[50px] w-[50px] items-center justify-center rounded-full bg-background font-display text-sm font-medium text-heading">
                         {initials}

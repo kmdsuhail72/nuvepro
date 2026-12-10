@@ -19,9 +19,9 @@ function SectorGlyph({ index }: { index: number }) {
       </defs>
       {index === 0 && (
         <g fill="none" stroke={`url(#${id})`} strokeWidth="1.5" strokeLinejoin="round">
-          <polygon points="22,6 36,14 22,22 8,14" fill="rgba(240,138,60,0.2)" />
+          <polygon points="22,6 36,14 22,22 8,14" fill="rgba(168,85,247,0.2)" />
           <polygon points="8,14 22,22 22,38 8,30" fill="rgba(139,92,246,0.16)" />
-          <polygon points="36,14 22,22 22,38 36,30" fill="rgba(240,138,60,0.12)" />
+          <polygon points="36,14 22,22 22,38 36,30" fill="rgba(168,85,247,0.12)" />
         </g>
       )}
       {index === 1 && (
@@ -30,16 +30,16 @@ function SectorGlyph({ index }: { index: number }) {
           <line x1="22" y1="22" x2="34" y2="12" />
           <line x1="22" y1="22" x2="10" y2="32" />
           <line x1="22" y1="22" x2="34" y2="32" />
-          <circle cx="22" cy="22" r="5" fill="rgba(240,138,60,0.24)" />
+          <circle cx="22" cy="22" r="5" fill="rgba(168,85,247,0.24)" />
           <circle cx="10" cy="12" r="3" fill="rgba(139,92,246,0.26)" />
-          <circle cx="34" cy="12" r="3" fill="rgba(240,138,60,0.24)" />
+          <circle cx="34" cy="12" r="3" fill="rgba(168,85,247,0.24)" />
           <circle cx="10" cy="32" r="3" fill="rgba(139,92,246,0.26)" />
-          <circle cx="34" cy="32" r="3" fill="rgba(240,138,60,0.24)" />
+          <circle cx="34" cy="32" r="3" fill="rgba(168,85,247,0.24)" />
         </g>
       )}
       {index === 2 && (
         <g fill="none" stroke={`url(#${id})`} strokeWidth="1.5" strokeLinejoin="round">
-          <polygon points="22,8 38,16 22,24 6,16" fill="rgba(240,138,60,0.2)" />
+          <polygon points="22,8 38,16 22,24 6,16" fill="rgba(168,85,247,0.2)" />
           <path d="M13,20 V30 C13,33 31,33 31,30 V20" fill="rgba(139,92,246,0.16)" />
           <line x1="36" y1="17" x2="36" y2="29" />
         </g>
@@ -47,13 +47,13 @@ function SectorGlyph({ index }: { index: number }) {
       {index === 3 && (
         <g fill="none" stroke={`url(#${id})`} strokeWidth="1.5" strokeLinejoin="round">
           <circle cx="22" cy="22" r="10" fill="rgba(139,92,246,0.16)" />
-          <circle cx="22" cy="22" r="4.5" fill="rgba(240,138,60,0.24)" />
+          <circle cx="22" cy="22" r="4.5" fill="rgba(168,85,247,0.24)" />
           <path d="M22 7V11M22 33V37M7 22H11M33 22H37M11.5 11.5L14.5 14.5M29.5 29.5L32.5 32.5M32.5 11.5L29.5 14.5M14.5 29.5L11.5 32.5" strokeLinecap="round" />
         </g>
       )}
       {index === 4 && (
         <g fill="none" stroke={`url(#${id})`} strokeWidth="1.5">
-          <circle cx="22" cy="22" r="14" fill="rgba(240,138,60,0.16)" />
+          <circle cx="22" cy="22" r="14" fill="rgba(168,85,247,0.16)" />
           <ellipse cx="22" cy="22" rx="7" ry="14" />
           <line x1="8" y1="22" x2="36" y2="22" />
           <path d="M10.5 15H33.5M10.5 29H33.5" />
@@ -122,7 +122,7 @@ export function IndustriesAndFooter() {
       <section className="relative isolate overflow-hidden bg-gradient-to-b from-navy to-navy-soft py-28 text-center">
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 -z-20 bg-[radial-gradient(circle_at_50%_50%,rgba(139,92,246,0.34),rgba(240,138,60,0.08)_40%,transparent_72%)]"
+          className="pointer-events-none absolute inset-0 -z-20 bg-[radial-gradient(circle_at_50%_50%,rgba(139,92,246,0.34),rgba(168,85,247,0.08)_40%,transparent_72%)]"
         />
         <div className="pointer-events-none absolute inset-0 -z-10 hidden opacity-85 lg:block" aria-hidden="true">
           {mounted && (

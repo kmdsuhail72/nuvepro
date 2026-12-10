@@ -278,7 +278,7 @@ export function LiveLabIde() {
       {/* Soft Periwinkle & Icy Cyan radial aura behind window */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -inset-4 rounded-3xl bg-[radial-gradient(circle_at_55%_48%,rgba(139,92,246,0.16),rgba(240,138,60,0.08)_46%,transparent_72%)] blur-2xl"
+        className="pointer-events-none absolute -inset-4 rounded-3xl bg-[radial-gradient(circle_at_55%_48%,rgba(139,92,246,0.16),rgba(168,85,247,0.08)_46%,transparent_72%)] blur-2xl"
         style={{ opacity: scrollState.bgOpacity }}
       />
 
@@ -380,7 +380,7 @@ export function LiveLabIde() {
               {/* Live Moving Cursor Dot */}
               <span
                 aria-hidden="true"
-                className="pointer-events-none absolute h-2 w-2 rounded-full bg-brand text-primary-foreground shadow-[0_0_12px_2px_rgba(240,138,60,0.65)] transition-all duration-700 ease-out"
+                className="pointer-events-none absolute h-2 w-2 rounded-full bg-brand text-primary-foreground shadow-[0_0_12px_2px_rgba(168,85,247,0.65)] transition-all duration-700 ease-out"
                 style={{ top: `${ghostCursor.top}px`, left: `${ghostCursor.left}px`, opacity: 0.72 }}
               />
 
@@ -440,7 +440,7 @@ export function LiveLabIde() {
                       key={`${line.text}-${i}`}
                       className={
                         line.kind === "validated"
-                          ? "pt-1 font-semibold text-brand drop-shadow-[0_0_12px_rgba(240,138,60,0.45)]"
+                          ? "pt-1 font-semibold text-brand drop-shadow-[0_0_12px_rgba(168,85,247,0.45)]"
                           : line.kind === "cmd"
                             ? "text-on-dark"
                             : line.kind === "wait"

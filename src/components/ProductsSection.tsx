@@ -18,27 +18,27 @@ function HoloGlyph({ index }: { index: number }) {
       </defs>
       {index === 0 && (
         <g fill="none" stroke={`url(#${id})`} strokeWidth="1.5" strokeLinejoin="round">
-          <polygon points="24,5 39,17 34,39 14,39 9,17" fill="rgba(240,138,60,0.1)" />
+          <polygon points="24,5 39,17 34,39 14,39 9,17" fill="rgba(168,85,247,0.1)" />
           <polyline points="17,24 22,29 31,19" stroke="var(--heading)" strokeWidth="1.9" strokeLinecap="round" />
         </g>
       )}
       {index === 1 && (
         <g fill="none" stroke={`url(#${id})`} strokeWidth="1.5" strokeLinejoin="round">
-          <polygon points="24,6 40,15 24,24 8,15" fill="rgba(240,138,60,0.12)" />
+          <polygon points="24,6 40,15 24,24 8,15" fill="rgba(168,85,247,0.12)" />
           <polygon points="8,15 24,24 24,42 8,33" fill="rgba(139,92,246,0.08)" />
-          <polygon points="40,15 24,24 24,42 40,33" fill="rgba(240,138,60,0.06)" />
+          <polygon points="40,15 24,24 24,42 40,33" fill="rgba(168,85,247,0.06)" />
         </g>
       )}
       {index === 2 && (
         <g fill="none" stroke={`url(#${id})`} strokeWidth="1.5" strokeLinejoin="round">
           <rect x="9" y="13" width="30" height="24" rx="4" fill="rgba(139,92,246,0.09)" />
           <line x1="9" y1="21" x2="39" y2="21" />
-          <circle cx="24" cy="29" r="4" fill="rgba(240,138,60,0.18)" />
+          <circle cx="24" cy="29" r="4" fill="rgba(168,85,247,0.18)" />
         </g>
       )}
       {index === 3 && (
         <g fill="none" stroke={`url(#${id})`} strokeWidth="1.5" strokeLinejoin="round">
-          <polygon points="24,8 39,16 24,24 9,16" fill="rgba(240,138,60,0.12)" />
+          <polygon points="24,8 39,16 24,24 9,16" fill="rgba(168,85,247,0.12)" />
           <polyline points="9,24 24,32 39,24" />
           <polyline points="9,32 24,40 39,32" />
         </g>
@@ -56,7 +56,7 @@ export function ProductsSection() {
       {/* Subtle architectural glow instead of busy neon matrix image */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_65%_50%_at_50%_15%,rgba(240,138,60,0.05),transparent_70%)]"
+        className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_65%_50%_at_50%_15%,rgba(168,85,247,0.05),transparent_70%)]"
       />
 
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

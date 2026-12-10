@@ -76,10 +76,10 @@ function PortalOrb({ reducedMotion }: { reducedMotion: boolean }) {
         />
       </mesh>
 
-      {/* Two gentle luminous rings (EcoCloud Orange & Violet) */}
+      {/* Two gentle luminous rings (Purple & Violet) */}
       <mesh ref={ring1} rotation={[Math.PI / 2.25, 0.32, 0]}>
         <torusGeometry args={[1.72, 0.008, 12, 140]} />
-        <meshBasicMaterial color="#F08A3C" transparent opacity={0.45} blending={AdditiveBlending} depthWrite={false} />
+        <meshBasicMaterial color="#A855F7" transparent opacity={0.45} blending={AdditiveBlending} depthWrite={false} />
       </mesh>
       <mesh ref={ring2} rotation={[Math.PI / 2.6, -0.42, 0.24]}>
         <torusGeometry args={[2.04, 0.007, 12, 140]} />
@@ -118,12 +118,12 @@ export default function FinalOrbPortal() {
     <div className="h-full w-full">
       <Canvas dpr={[1, 1.4]} camera={{ position: [0, 0, 5.2], fov: 44 }} gl={{ antialias: true, alpha: true }}>
         <ambientLight intensity={0.6} color="#EFE7FF" />
-        <pointLight position={[-3.5, 2, 3]} intensity={16} color="#F08A3C" />
+        <pointLight position={[-3.5, 2, 3]} intensity={16} color="#A855F7" />
         <pointLight position={[3.5, -2, 3]} intensity={16} color="#8B5CF6" />
         <PortalOrb reducedMotion={reducedMotion} />
         <Environment resolution={128}>
           <Lightformer intensity={2.2} color="#FAF7FF" position={[0, 5, -2]} scale={[10, 10, 1]} />
-          <Lightformer intensity={1.8} color="#F08A3C" position={[-5, 1, -1]} rotation-y={Math.PI / 2} scale={[16, 1, 1]} />
+          <Lightformer intensity={1.8} color="#A855F7" position={[-5, 1, -1]} rotation-y={Math.PI / 2} scale={[16, 1, 1]} />
           <Lightformer intensity={1.6} color="#8B5CF6" position={[5, -1, -1]} rotation-y={-Math.PI / 2} scale={[16, 1, 1]} />
         </Environment>
       </Canvas>

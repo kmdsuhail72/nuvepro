@@ -50,7 +50,7 @@ function CloudArchitecture({
   const targetHaloRef = useRef<Mesh>(null);
   const elapsed = useRef(0);
 
-  const cyanColor = useMemo(() => new Color("#F08A3C"), []);
+  const cyanColor = useMemo(() => new Color("#A855F7"), []);
   const periwinkleColor = useMemo(() => new Color("#8B5CF6"), []);
 
   const edgeCurves = useMemo(() => {
@@ -112,7 +112,7 @@ function CloudArchitecture({
         <group key={i}>
           <mesh geometry={edge.geom}>
             <meshBasicMaterial
-              color={i % 2 === 0 ? "#F08A3C" : "#8B5CF6"}
+              color={i % 2 === 0 ? "#A855F7" : "#8B5CF6"}
               transparent
               opacity={0.34}
               blending={AdditiveBlending}
@@ -125,7 +125,7 @@ function CloudArchitecture({
             }}
           >
             <sphereGeometry args={[0.045, 12, 12]} />
-            <meshBasicMaterial color="#F08A3C" transparent opacity={0.9} blending={AdditiveBlending} depthWrite={false} />
+            <meshBasicMaterial color="#A855F7" transparent opacity={0.9} blending={AdditiveBlending} depthWrite={false} />
           </mesh>
         </group>
       ))}
@@ -138,7 +138,7 @@ function CloudArchitecture({
             {node.isDeployedTarget ? (
               <meshStandardMaterial
                 ref={targetMatRef}
-                color="#F08A3C"
+                color="#A855F7"
                 emissive="#8B5CF6"
                 emissiveIntensity={0.45}
                 roughness={0.18}
@@ -163,7 +163,7 @@ function CloudArchitecture({
             <mesh ref={targetHaloRef}>
               <sphereGeometry args={[node.size * 1.45, 20, 20]} />
               <meshBasicMaterial
-                color="#F08A3C"
+                color="#A855F7"
                 transparent
                 opacity={deployedActive ? 0.28 : 0.08}
                 blending={AdditiveBlending}
@@ -200,7 +200,7 @@ export default function CloudArchScene({
     <div className="h-full w-full">
       <Canvas dpr={[1, 1.35]} camera={{ position: [0, 0, 5.4], fov: 44 }} gl={{ antialias: true, alpha: true }}>
         <ambientLight intensity={0.7} color="#1E132B" />
-        <pointLight position={[-3, 2.5, 3]} intensity={14} color="#F08A3C" />
+        <pointLight position={[-3, 2.5, 3]} intensity={14} color="#A855F7" />
         <pointLight position={[3, -2, 3]} intensity={12} color="#8B5CF6" />
         <CloudArchitecture deployedActive={deployedActive} fastMode={fastMode} reducedMotion={reducedMotion} />
       </Canvas>

@@ -20,9 +20,9 @@ const DUST_MOTE_COUNT = 54;
 const BLADE_COUNT = 10;
 
 const PALETTE = {
-  cyan: "#F08A3C",
+  cyan: "#A855F7",
   periwinkle: "#8B5CF6",
-  rose: "#FDBA74",
+  rose: "#E879F9",
   titanium: "#EDE5FF",
   slateAmbient: "#1A1125",
   ice: "#FAF7FF",
@@ -59,9 +59,9 @@ const CAUSTIC_FRAGMENT = /* glsl */ `
     float radialMask = smoothstep(1.0, 0.18, dist) * smoothstep(0.05, 0.3, dist);
     float intensity = caustic * radialMask * (0.28 + 0.25 * uOpen);
 
-    vec3 cCyan = vec3(0.941, 0.541, 0.235);
+    vec3 cCyan = vec3(0.659, 0.333, 0.969);
     vec3 cPeri = vec3(0.545, 0.361, 0.965);
-    vec3 cRose = vec3(0.992, 0.729, 0.455);
+    vec3 cRose = vec3(0.910, 0.475, 0.976);
 
     vec3 col = mix(cCyan, cPeri, 0.5 + 0.5 * sin(angle * 2.0 + t * 0.4));
     col = mix(col, cRose, 0.14 * smoothstep(0.5, 0.9, caustic));
