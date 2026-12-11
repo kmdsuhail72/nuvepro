@@ -15,7 +15,7 @@ type Message = {
 const INITIAL_MESSAGE: Message = {
   id: "welcome",
   sender: "bot",
-  text: "Hi! I'm the Nuvepro AI Readiness Assistant. Ask me about our 14-Day AI Bootcamp, Cloud Sandboxes, LMS integrations, or schedule a Readiness Demo.",
+  text: "Hi! I'm the Exesum AI Readiness Assistant. Ask me about our 14-Day AI Bootcamp, Cloud Sandboxes, LMS integrations, or schedule a Readiness Demo.",
 };
 
 function InlineDemoForm({ onSubmitted }: { onSubmitted: (summary: string) => void }) {
@@ -36,7 +36,7 @@ function InlineDemoForm({ onSubmitted }: { onSubmitted: (summary: string) => voi
     return (
       <div className="mt-3 flex items-center gap-2 rounded-xl border border-brand/35 bg-brand/10 px-3 py-2.5 text-xs text-brand-deep">
         <CheckCircle2 className="h-4 w-4 shrink-0 text-brand-deep" />
-        <span>Details ready! Continue on Nuvepro&rsquo;s demo calendar below to lock in your slot.</span>
+        <span>Details ready! Continue on Exesum&rsquo;s demo calendar below to lock in your slot.</span>
       </div>
     );
   }
@@ -136,7 +136,7 @@ export function NuveproChatbot() {
     <div className="fixed bottom-5 right-5 z-50 flex flex-col items-end gap-3">
       {open && (
         <section
-          aria-label="Nuvepro AI Readiness Chatbot"
+          aria-label="Exesum AI Readiness Chatbot"
           className="crystal-glass flex h-[540px] max-h-[82vh] w-[calc(100vw-2.5rem)] max-w-[400px] flex-col overflow-hidden rounded-3xl"
         >
           {/* Header */}
@@ -146,7 +146,7 @@ export function NuveproChatbot() {
                 <span className="h-2 w-2 rounded-full bg-brand text-primary-foreground" />
               </span>
               <div>
-                <p className="font-display text-sm font-medium text-heading">Nuvepro AI Assistant</p>
+                <p className="font-display text-sm font-medium text-heading">Exesum AI Assistant</p>
                 <p className="font-mono text-[10px] font-medium uppercase tracking-wider text-muted-foreground">
                   Luminous Readiness Concierge
                 </p>
@@ -207,7 +207,7 @@ export function NuveproChatbot() {
                             sender: "bot",
                             text: `${summary} Our team responds within one business day.`,
                             actions: [
-                              { label: "Open Nuvepro Demo Page", href: "https://s5.nuvepro.com/demo/", external: true },
+                              { label: "Open Exesum Demo Page", href: "https://s5.nuvepro.com/demo/", external: true },
                             ],
                           },
                         ])
@@ -297,7 +297,7 @@ export function NuveproChatbot() {
         type="button"
         onClick={() => setOpen((v) => !v)}
         aria-expanded={open}
-        aria-label={open ? "Close Nuvepro AI Chatbot" : "Open Nuvepro AI Chatbot"}
+        aria-label={open ? "Close Exesum AI Chatbot" : "Open Exesum AI Chatbot"}
         className="btn-ai-pill flex items-center gap-2.5 rounded-full px-5 py-3 text-sm font-medium text-heading"
       >
         {open ? (
@@ -308,7 +308,7 @@ export function NuveproChatbot() {
         ) : (
           <>
             <span className="h-1.5 w-1.5 rounded-full bg-brand text-primary-foreground" aria-hidden="true" />
-            <span className="font-display tracking-[-0.01em]">Ask Nuvepro AI</span>
+            <span className="font-display tracking-[-0.01em]">Ask Exesum AI</span>
           </>
         )}
       </button>

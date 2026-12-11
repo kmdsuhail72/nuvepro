@@ -59,7 +59,7 @@ export const EDTECH_PAGE_CONFIG: SectorPageConfig = {
   titlePrefix: "Deliver Job-Ready Talent. Not Just ",
   titleHighlight: "Course Completions.",
   subtitle:
-    "Nuvepro enables EdTechs and skilling providers to offer hands-on learning experiences that build real capabilities, improve learner outcomes, and increase placement rates.",
+    "Exesum enables EdTechs and skilling providers to offer hands-on learning experiences that build real capabilities, improve learner outcomes, and increase placement rates.",
   telemetryTitle: "EdTech Readiness Telemetry",
   heroMetrics: [
     { value: "2–3X", label: "Learner Job-Readiness Score Lift" },
@@ -68,23 +68,23 @@ export const EDTECH_PAGE_CONFIG: SectorPageConfig = {
   telemetryNote: "Zero-setup browser cloud labs, auto-graded assessments & placement dashboards.",
   trustedHeading: "Trusted by Enterprises and EdTechs Focused on Real-World Outcomes",
   trustedOrgs: ["TCS", "Genpact", "Tech Mahindra", "Coursera Partners", "Workday", "Degreed", "AWS"],
-  whyLabel: "Why Nuvepro for EdTechs & Skilling Providers",
+  whyLabel: "Why Exesum for EdTechs & Skilling Providers",
   whyHeadingPrefix: "Most EdTechs focus on video-based learning and MCQ assessments. ",
   whyHeadingHighlight: "That’s no longer enough",
   whySubtitle:
-    "Nuvepro brings real-world labs, role-based assessments, and deployment readiness – helping your learners gain skills that employers trust.",
+    "Exesum brings real-world labs, role-based assessments, and deployment readiness – helping your learners gain skills that employers trust.",
   challenges: EDTECH_CHALLENGES,
   outcomesHeadingPrefix: "Go Beyond Certifications to ",
   outcomesHeadingHighlight: "Measurable Placement Success",
   outcomesSubtitle:
-    "Nuvepro helps EdTechs go beyond certifications – by enabling job-readiness, increasing learner success, and reducing the placement gap.",
+    "Exesum helps EdTechs go beyond certifications – by enabling job-readiness, increasing learner success, and reducing the placement gap.",
   featuredStatBadge: "Flagship Impact",
   featuredStatValue: "2–3X",
   outcomes: EDTECH_OUTCOMES,
   solutionsHeadingPrefix: "Upskill, Assess, and Activate Talent ",
   solutionsHeadingHighlight: "at Scale",
   solutionsSubtitle:
-    "Nuvepro offers an integrated platform to upskill, assess, and activate your workforce for project delivery – at scale.",
+    "Exesum offers an integrated platform to upskill, assess, and activate your workforce for project delivery – at scale.",
   upskillingSolutions: EDTECH_UPSKILLING_SOLUTIONS,
   validationSolutions: EDTECH_VALIDATION_SOLUTIONS,
   complianceSubtitle: "Built for trust and scale across global institutions.",
@@ -94,9 +94,9 @@ export const EDTECH_PAGE_CONFIG: SectorPageConfig = {
   ctaHeadingHighlight: "Job-Ready Learning",
   ctaHeadingSuffix: " at Scale?",
   ctaSubtitle:
-    "Your learners need more than lectures – they need experience. Nuvepro helps you deliver real-world learning with real-world outcomes.",
+    "Your learners need more than lectures – they need experience. Exesum helps you deliver real-world learning with real-world outcomes.",
   ctaPoints: EDTECH_CTA_POINTS,
-  ctaFooter: "Schedule a quick call to see how Nuvepro can power hands-on learning for your programs.",
+  ctaFooter: "Schedule a quick call to see how Exesum can power hands-on learning for your programs.",
 };
 
 export const ITS_PAGE_CONFIG: SectorPageConfig = {
@@ -115,11 +115,11 @@ export const ITS_PAGE_CONFIG: SectorPageConfig = {
   telemetryNote: "Validate deployability across accounts with role-based labs and real-world project simulations.",
   trustedHeading: "Trusted by Enterprises and EdTechs Focused on Real-World Outcomes",
   trustedOrgs: ["TCS", "Tech Mahindra", "Genpact", "AWS Partner", "Workday", "Cornerstone", "Degreed"],
-  whyLabel: "Why Nuvepro for IT Services",
+  whyLabel: "Why Exesum for IT Services",
   whyHeadingPrefix: "Traditional skilling models focus on completion – ",
   whyHeadingHighlight: "not deployability.",
   whySubtitle:
-    "At Nuvepro, we shift the focus to Project readiness, helping your teams deliver where it counts: on live projects.",
+    "At Exesum, we shift the focus to Project readiness, helping your teams deliver where it counts: on live projects.",
   challenges: [
     {
       challenge: "Course Completions ≠ Real Capability.",
@@ -141,7 +141,7 @@ export const ITS_PAGE_CONFIG: SectorPageConfig = {
   outcomesHeadingPrefix: "Deploy Faster, Reduce Risk, and ",
   outcomesHeadingHighlight: "Boost Utilization",
   outcomesSubtitle:
-    "With Nuvepro, IT Services firms don’t just train – they deploy faster, reduce risk, and improve client satisfaction. Here’s what you can expect.",
+    "With Exesum, IT Services firms don’t just train – they deploy faster, reduce risk, and improve client satisfaction. Here’s what you can expect.",
   featuredStatBadge: "Delivery Acceleration",
   featuredStatValue: "40–50%",
   outcomes: [
@@ -182,12 +182,12 @@ export const ITS_PAGE_CONFIG: SectorPageConfig = {
   solutionsHeadingPrefix: "Upskill, Assess, and Activate Talent ",
   solutionsHeadingHighlight: "at Scale",
   solutionsSubtitle:
-    "Nuvepro offers an integrated platform to upskill, assess, and activate your workforce for project delivery – at scale.",
+    "Exesum offers an integrated platform to upskill, assess, and activate your workforce for project delivery – at scale.",
   upskillingSolutions: EDTECH_UPSKILLING_SOLUTIONS,
   validationSolutions: EDTECH_VALIDATION_SOLUTIONS,
   complianceSubtitle: "Built for trust and scale across global enterprises.",
   integrationsSubtitle:
-    "Nuvepro connects with your existing learning and talent infrastructure to deliver hands-on labs and real-time skill validation.",
+    "Exesum connects with your existing learning and talent infrastructure to deliver hands-on labs and real-time skill validation.",
   ctaEyebrow: "Start Building Readiness",
   ctaHeadingPrefix: "Ready to Build a ",
   ctaHeadingHighlight: "Project-Ready",
@@ -195,5 +195,5 @@ export const ITS_PAGE_CONFIG: SectorPageConfig = {
   ctaSubtitle:
     "Your next-gen IT workforce doesn’t need another course. They need the right skills, in the right environment, at the right time.",
   ctaPoints: ["Accelerate project readiness.", "Reduce bench time.", "Deliver real business outcomes."],
-  ctaFooter: "Schedule a quick call to see how Nuvepro can enable project-ready teams in weeks.",
+  ctaFooter: "Schedule a quick call to see how Exesum can enable project-ready teams in weeks.",
 };

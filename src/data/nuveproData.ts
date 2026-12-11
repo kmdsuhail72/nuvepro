@@ -48,7 +48,7 @@ export const NAV_DROPDOWNS: NavGroup[] = [
       { label: "Newsletters", href: "https://s5.nuvepro.com/newsletter/", external: true },
       { label: "EBooks", href: "https://s5.nuvepro.com/ebook/", external: true },
       { label: "Press Releases", href: "https://s5.nuvepro.com/press-release/", external: true },
-      { label: "Nuvepro in the News", href: "https://s5.nuvepro.com/press-releases/", external: true },
+      { label: "Exesum in the News", href: "https://s5.nuvepro.com/press-releases/", external: true },
     ],
   },
 ];
@@ -223,21 +223,21 @@ export const CLIENT_STORIES = [
     role: "Global Head, Talent Development at TCS",
     company: "TCS",
     quote:
-      "Any learning is incomplete if it is not amply practiced and assessed in a real-world like environment. At TCS, we want our employees to get hands-on experience so they can effectively use that learning to design transformational solutions for our customers' real life business problems. Hand-on labs like the ones Nuvepro helped us rapidly set up, deliver a balanced learning of theory and practice. The scalability and flexibility in setting up a production-like environment.",
+      "Any learning is incomplete if it is not amply practiced and assessed in a real-world like environment. At TCS, we want our employees to get hands-on experience so they can effectively use that learning to design transformational solutions for our customers' real life business problems. Hand-on labs like the ones Exesum helped us rapidly set up, deliver a balanced learning of theory and practice. The scalability and flexibility in setting up a production-like environment.",
   },
   {
     name: "Harshvendra Soin",
     role: "Global CPO & Head of Marketing at Tech Mahindra",
     company: "Tech Mahindra",
     quote:
-      "At Tech Mahindra, we are focused on supporting the digital transformation journey of our customers across the globe by providing relevant solutions powered by emerging technologies such as cloud. In all this, our tech talent serves as a pillar of support. With our partnership with Nuvepro, we are looking to further strengthen the base by investing in niche skills to build a future-ready talent ecosystem.",
+      "At Tech Mahindra, we are focused on supporting the digital transformation journey of our customers across the globe by providing relevant solutions powered by emerging technologies such as cloud. In all this, our tech talent serves as a pillar of support. With our partnership with Exesum, we are looking to further strengthen the base by investing in niche skills to build a future-ready talent ecosystem.",
   },
   {
     name: "Sreekanth Menon",
     role: "AI/ML Global Practice Lead, Genpact",
     company: "Genpact",
     quote:
-      "At Genpact, one of our key pillars of success has been the sustained investment in the learning and development of our employees to build critical new skills in areas such as digital, data, and analytics that are needed in a changing world. Our collaboration with Nuvepro for their Playground Labs reaffirms our ongoing commitment to build talent for the future and enables them to continue creating value for our clients while building career resilience.",
+      "At Genpact, one of our key pillars of success has been the sustained investment in the learning and development of our employees to build critical new skills in areas such as digital, data, and analytics that are needed in a changing world. Our collaboration with Exesum for their Playground Labs reaffirms our ongoing commitment to build talent for the future and enables them to continue creating value for our clients while building career resilience.",
   },
 ];
 

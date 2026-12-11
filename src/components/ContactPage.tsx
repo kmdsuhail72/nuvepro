@@ -18,7 +18,7 @@ import { HoloTiltCard, RevealSection } from "./CrystalPrimitives";
 const CORPORATE_ADDRESS =
   "#2, Sona Tower, 8/1, 32nd E Cross Road, 4th T Block East, Jayanagar, Bangalore, Karnataka, India - 560041";
 
-const GENERAL_EMAIL = "info@nuvepro.com";
+const GENERAL_EMAIL = "info@exesum.com";
 const GENERAL_PHONE = "+91-9742004201";
 
 const SEGMENT_ENQUIRIES = [
@@ -135,7 +135,7 @@ export function ContactPage() {
               Let&rsquo;s Start a Conversation!
             </p>
             <p className="mt-3 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-[17px]">
-              Connect with Nuvepro&rsquo;s enterprise skilling, EdTech, ITES, or GCC specialists to explore preconfigured
+              Connect with Exesum&rsquo;s enterprise skilling, EdTech, ITES, or GCC specialists to explore preconfigured
               cloud labs, role-readiness assessments, and AI bootcamps.
             </p>
 
@@ -417,7 +417,7 @@ export function ContactPage() {
                     rel="noreferrer"
                     className="text-xs font-semibold text-muted-foreground transition hover:text-brand-deep hover:underline"
                   >
-                    Open official Nuvepro portal →
+                    Open official Exesum portal →
                   </a>
                 </div>
               </form>
@@ -459,7 +459,7 @@ export function ContactPage() {
 
             <div className="rounded-3xl border border-border bg-card p-7 shadow-card">
               <h3 className="flex items-center gap-2 font-display text-lg font-extrabold text-heading">
-                <Building2 className="h-5 w-5 text-brand" /> Nuvepro Technologies Pvt Ltd
+                <Building2 className="h-5 w-5 text-brand" /> Exesum Technologies Pvt Ltd
               </h3>
               <p className="mt-3 flex items-start gap-2.5 text-sm leading-relaxed text-muted-foreground">
                 <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-brand" />

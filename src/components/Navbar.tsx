@@ -16,7 +16,7 @@ function NuveproLogoSvg() {
         strokeLinejoin="round"
       />
       <path
-        d="M8.5 15.5V8.5L15.5 15.5V8.5"
+        d="M15 8.5H9.5V15.5H15M9.5 12H14"
         stroke="var(--brand)"
         strokeWidth="1.85"
         strokeLinecap="round"
@@ -237,11 +237,11 @@ export function Navbar({ activePage = "home" }: { activePage?: NuveproPage }) {
               navigateTo("/");
             }}
             className="nav-logo"
-            aria-label="Nuvepro home"
+            aria-label="Exesum home"
           >
             <NuveproLogoSvg />
             <span className="font-display text-[17px] font-bold leading-none tracking-tight text-heading">
-              nuvepro
+              Exesum
             </span>
           </a>
 

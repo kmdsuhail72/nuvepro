@@ -5,8 +5,8 @@ const CloudArchScene = lazy(() => import("./CloudArchScene"));
 
 const CODE_LINES = [
   "// Real-world AWS EKS AI sandbox lab",
-  "import { NuveproLab } from '@nuvepro/core';",
-  "const lab = new NuveproLab({ env: 'aws-eks' });",
+  "import { ExesumLab } from '@exesum/core';",
+  "const lab = new ExesumLab({ env: 'aws-eks' });",
   "await lab.provision();",
   "const project = lab.project('ai-readiness');",
   "await project.deploy();",
@@ -19,7 +19,7 @@ type TerminalLine = {
 };
 
 const TERMINAL_LINES: TerminalLine[] = [
-  { text: "$ nuvepro init --env aws-eks", kind: "cmd" },
+  { text: "$ exesum init --env aws-eks", kind: "cmd" },
   { text: "⏳ Provisioning cluster...", kind: "wait" },
   { text: "✓ EKS cluster created (3 nodes)", kind: "pass" },
   { text: "✓ Deploying AI workload...", kind: "pass" },
@@ -351,7 +351,7 @@ export function LiveLabIde() {
             {/* Center: Tab Pill */}
             <div className="flex items-center gap-1.5 rounded-full border border-navy-soft bg-navy/85 px-3 py-1 font-mono text-[11px] text-on-dark-muted">
               <Terminal className="h-3 w-3 text-brand" aria-hidden="true" />
-              <span>nuvepro-lab:~/aws-eks-cluster</span>
+              <span>exesum-lab:~/aws-eks-cluster</span>
             </div>
 
             {/* Right: Live Status & Run Trigger */}

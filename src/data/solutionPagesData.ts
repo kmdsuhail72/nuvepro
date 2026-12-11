@@ -64,7 +64,7 @@ export const SOLUTION_PAGES: Record<SolutionPageKey, SolutionPageConfig> = {
     key: "solution-freshers",
     slug: "/job-readiness-for-new-graduates/",
     breadcrumb: "Freshers Onboarding Training",
-    eyebrow: "Nuvepro Solutions · Campus-to-Billable Onboarding",
+    eyebrow: "Exesum Solutions · Campus-to-Billable Onboarding",
     heroPrefix: "Accelerate Job Readiness for New Graduates with ",
     heroHighlight: "Role-Aligned Learning Paths",
     heroSubtitle: "Deliver project-ready talent from Day one.",
@@ -84,7 +84,7 @@ export const SOLUTION_PAGES: Record<SolutionPageKey, SolutionPageConfig> = {
       { title: "Training that doesn’t simulate real project execution." },
       { title: "Zero exposure to real-world scenarios before deployment." },
     ],
-    approachEyebrow: "Nuvepro's Solution: Future-Ready Onboarding",
+    approachEyebrow: "Exesum's Solution: Future-Ready Onboarding",
     approachHeading: "Accelerate Fresher Productivity From Day One",
     approachSubtitle:
       "We bridge the gap between learning and execution through immersive, project-based onboarding experiences.",
@@ -143,7 +143,7 @@ export const SOLUTION_PAGES: Record<SolutionPageKey, SolutionPageConfig> = {
     key: "solution-bench",
     slug: "/accelerate-bench-to-billable-transition/",
     breadcrumb: "Bench Management",
-    eyebrow: "Nuvepro Solutions · Bench-to-Billable Acceleration",
+    eyebrow: "Exesum Solutions · Bench-to-Billable Acceleration",
     heroPrefix: "Accelerate Bench-to-Billable Transition with ",
     heroHighlight: "Role-Ready Skilling Tracks",
     heroSubtitle: "Shorten idle time and boost utilization with targeted, hands-on upskilling.",
@@ -175,7 +175,7 @@ export const SOLUTION_PAGES: Record<SolutionPageKey, SolutionPageConfig> = {
         description: "Without data-driven insights, it's hard to prioritize, allocate, or forecast bench movement.",
       },
     ],
-    approachEyebrow: "Nuvepro’s Bench Management Solution",
+    approachEyebrow: "Exesum’s Bench Management Solution",
     approachHeading: "Transform Your Bench Into a Pipeline of Deployment-Ready Talent",
     approachSubtitle: "Through personalized, browser-based hands-on labs and real-time skill validation.",
     capabilities: [
@@ -196,7 +196,7 @@ export const SOLUTION_PAGES: Record<SolutionPageKey, SolutionPageConfig> = {
         description: "Full visibility into learner progress, readiness levels, and allocation potential by account.",
       },
     ],
-    phasesHeading: "The Bench-to-Billable Journey with Nuvepro",
+    phasesHeading: "The Bench-to-Billable Journey with Exesum",
     phases: [
       { phase: "Phase 01", title: "Readiness Assessment", detail: "Evaluate current skill levels with auto-graded role-based tests." },
       { phase: "Phase 02", title: "Learning Path Deployment", detail: "Assign hands-on labs and guided challenges to close identified gaps." },
@@ -231,7 +231,7 @@ export const SOLUTION_PAGES: Record<SolutionPageKey, SolutionPageConfig> = {
     ctaHeadingHighlight: "Boost Utilization",
     ctaHeadingSuffix: "?",
     ctaSubtitle:
-      "Nuvepro’s Bench Management platform is built to create value, accelerate delivery, and retain top talent.",
+      "Exesum’s Bench Management platform is built to create value, accelerate delivery, and retain top talent.",
     ctaPrimaryLabel: "Book a Readiness Consultation",
   },
 
@@ -239,7 +239,7 @@ export const SOLUTION_PAGES: Record<SolutionPageKey, SolutionPageConfig> = {
     key: "solution-project",
     slug: "/develop-skills-with-project-based-learning/",
     breadcrumb: "Project Readiness Training",
-    eyebrow: "Nuvepro Solutions · Applied Project-Based Learning",
+    eyebrow: "Exesum Solutions · Applied Project-Based Learning",
     heroPrefix: "Develop Deep Skills with ",
     heroHighlight: "Project-Based Learning",
     heroSuffix: " Aligned to Business Goals",
@@ -260,7 +260,7 @@ export const SOLUTION_PAGES: Record<SolutionPageKey, SolutionPageConfig> = {
       { title: "Failure to clear client evaluations or project-readiness assessments" },
       { title: "Lack of exposure to real project workflows, tools, and execution models" },
     ],
-    approachEyebrow: "How Nuvepro Accelerates Project-Based Learning",
+    approachEyebrow: "How Exesum Accelerates Project-Based Learning",
     approachHeading: "Empower Your Teams to Conquer Real-World Projects",
     approachSubtitle: "Role-specific, fail-safe sandbox environments mirror production delivery.",
     capabilities: [
@@ -293,7 +293,7 @@ export const SOLUTION_PAGES: Record<SolutionPageKey, SolutionPageConfig> = {
       { title: "Assessment-Driven Learning Journeys", description: "Adaptive learning paths guided by individual skill progress." },
       { title: "Stronger Client Trust", description: "Teams demonstrate applied capability from day one — not just certificates." },
     ],
-    ctaEyebrow: "Partner With Nuvepro",
+    ctaEyebrow: "Partner With Exesum",
     ctaHeadingPrefix: "Build a ",
     ctaHeadingHighlight: "Future-Ready Workforce",
     ctaHeadingSuffix: " That Delivers",
@@ -306,7 +306,7 @@ export const SOLUTION_PAGES: Record<SolutionPageKey, SolutionPageConfig> = {
     key: "solution-digital",
     slug: "/improve-roi-of-digital-learning-platforms/",
     breadcrumb: "Complements Digital/In Person Training",
-    eyebrow: "Nuvepro Solutions · Embedded Practice Environments",
+    eyebrow: "Exesum Solutions · Embedded Practice Environments",
     heroPrefix: "Improve ROI of Digital Learning Platforms with ",
     heroHighlight: "Embedded Practice Environments",
     heroSubtitle: "Turn course consumption across Udemy, LMS, and cohort training into real skill development.",
@@ -337,9 +337,9 @@ export const SOLUTION_PAGES: Record<SolutionPageKey, SolutionPageConfig> = {
         description: "Balancing tailored labs with enterprise scale and budget constraints is challenging.",
       },
     ],
-    approachEyebrow: "How Nuvepro Adds Real-World Experience",
+    approachEyebrow: "How Exesum Adds Real-World Experience",
     approachHeading: "Experiential Labs Mapped Directly to Your Courses",
-    approachSubtitle: "Each Nuvepro-enhanced course integrates guided labs, scenarios, and readiness validation.",
+    approachSubtitle: "Each Exesum-enhanced course integrates guided labs, scenarios, and readiness validation.",
     capabilities: [
       {
         title: "Guided Hands-On Labs",
@@ -377,7 +377,7 @@ export const SOLUTION_PAGES: Record<SolutionPageKey, SolutionPageConfig> = {
       { component: "Setup Cost", details: "Course mapping, lab design, documentation creation" },
       { component: "Per-User Cost", details: "Platform access, infrastructure usage, delivery & support" },
     ],
-    benefitsEyebrow: "Benefits of Nuvepro + Digital Learning",
+    benefitsEyebrow: "Benefits of Exesum + Digital Learning",
     benefitsHeading: "Maximize Every Dollar of Learning Investment",
     benefits: [
       { title: "Make learning actionable with real-world lab practice" },
@@ -390,7 +390,7 @@ export const SOLUTION_PAGES: Record<SolutionPageKey, SolutionPageConfig> = {
     ctaHeadingPrefix: "Turn Video Courses Into ",
     ctaHeadingHighlight: "Measurable Capability",
     ctaSubtitle:
-      "Nuvepro extends Udemy for Business and existing LMS platforms into a hands-on skilling engine.",
+      "Exesum extends Udemy for Business and existing LMS platforms into a hands-on skilling engine.",
     ctaPrimaryLabel: "Book a Demo",
   },
 
@@ -398,10 +398,10 @@ export const SOLUTION_PAGES: Record<SolutionPageKey, SolutionPageConfig> = {
     key: "solution-genai",
     slug: "/powering-genai-readiness/",
     breadcrumb: "Gen AI Skilling",
-    eyebrow: "Nuvepro Solutions · Enterprise GenAI Enablement",
+    eyebrow: "Exesum Solutions · Enterprise GenAI Enablement",
     heroPrefix: "Powering ",
     heroHighlight: "GenAI Readiness",
-    heroSuffix: " with Nuvepro’s Hands-On Skilling",
+    heroSuffix: " with Exesum’s Hands-On Skilling",
     heroSubtitle: "Equip developers, data teams, and business roles to apply GenAI confidently in real workflows.",
     telemetryTitle: "GenAI Enablement Telemetry",
     heroMetrics: [
@@ -430,8 +430,8 @@ export const SOLUTION_PAGES: Record<SolutionPageKey, SolutionPageConfig> = {
         description: "Without role-ready GenAI talent, pilot projects stall or underdeliver on ROI.",
       },
     ],
-    approachEyebrow: "Introducing Nuvepro GenAI Skilling Bundles",
-    approachHeading: "What's Inside a Nuvepro GenAI Skill Bundle?",
+    approachEyebrow: "Introducing Exesum GenAI Skilling Bundles",
+    approachHeading: "What's Inside a Exesum GenAI Skill Bundle?",
     approachSubtitle: "Modular, hands-on workspaces built so teams learn by building real enterprise AI tools.",
     capabilities: [
       {
@@ -451,7 +451,7 @@ export const SOLUTION_PAGES: Record<SolutionPageKey, SolutionPageConfig> = {
         description: "Auto-evaluated assessments and readiness dashboards benchmark individual and cohort mastery.",
       },
     ],
-    specTableHeading: "What You Get With Nuvepro’s GenAI Bundles",
+    specTableHeading: "What You Get With Exesum’s GenAI Bundles",
     specTableRows: [
       { component: "Sandboxes", details: "Safe, isolated guided environments to test and innovate with GenAI tools" },
       { component: "Practice Projects", details: "Scenario-based, time-bound challenges solving real GenAI problems" },
@@ -470,7 +470,7 @@ export const SOLUTION_PAGES: Record<SolutionPageKey, SolutionPageConfig> = {
     ctaHeadingHighlight: "Production-Ready GenAI",
     ctaHeadingSuffix: " Teams?",
     ctaSubtitle:
-      "Nuvepro helps enterprises use GenAI meaningfully across engineering and business workflows.",
+      "Exesum helps enterprises use GenAI meaningfully across engineering and business workflows.",
     ctaPrimaryLabel: "Book a Demo of GenAI Bundles",
   },
 
@@ -478,7 +478,7 @@ export const SOLUTION_PAGES: Record<SolutionPageKey, SolutionPageConfig> = {
     key: "solution-hackathons",
     slug: "/real-world-readiness-with-hackathons/",
     breadcrumb: "Hackathons",
-    eyebrow: "Nuvepro Solutions · Challenge-Based Workforce Readiness",
+    eyebrow: "Exesum Solutions · Challenge-Based Workforce Readiness",
     heroKicker: "AI Training Lab & Environments",
     heroPrefix: "Drive Real-World Readiness Through ",
     heroHighlight: "Industry-Aligned Hackathons",
@@ -510,8 +510,8 @@ export const SOLUTION_PAGES: Record<SolutionPageKey, SolutionPageConfig> = {
         description: "Hard to run high-impact practical assessments at scale while preserving role relevance.",
       },
     ],
-    approachEyebrow: "How Nuvepro Hackathons Build Deployment-Ready Teams",
-    approachHeading: "4 Pillars of Every Nuvepro Hackathon",
+    approachEyebrow: "How Exesum Hackathons Build Deployment-Ready Teams",
+    approachHeading: "4 Pillars of Every Exesum Hackathon",
     approachSubtitle: "Simulate live project delivery conditions with automated scorecards.",
     capabilities: [
       {
@@ -551,7 +551,7 @@ export const SOLUTION_PAGES: Record<SolutionPageKey, SolutionPageConfig> = {
       { component: "Setup Cost", details: "Challenge design, lab setup, documentation, and integration" },
       { component: "Per-User Cost", details: "Platform access, cloud infra usage, support, analytics & evaluations" },
     ],
-    benefitsEyebrow: "Benefits of Nuvepro Hackathons",
+    benefitsEyebrow: "Benefits of Exesum Hackathons",
     benefitsHeading: "Prove Real Capability In Real Time",
     benefits: [
       { title: "Enable job- and project-readiness through hands-on challenge" },

@@ -18,7 +18,7 @@ export function JourneyAndSolutions() {
               From Capability Gaps to <span className="holo-gradient-text font-semibold">Delivery-Ready</span> Teams
             </h2>
             <p className="mt-4 text-base leading-[1.6] text-muted-foreground sm:text-[17px]">
-              Nuvepro ensures your workforce is ready to perform from day one, by combining hands-on skill development
+              Exesum ensures your workforce is ready to perform from day one, by combining hands-on skill development
               with real-world validation &ndash; all mapped to the outcomes that matter.
             </p>
           </RevealSection>
@@ -71,7 +71,7 @@ export function JourneyAndSolutions() {
                     While others offer course libraries,
                   </p>
                   <p className="mt-2 font-display text-2xl font-medium leading-snug text-heading sm:text-3xl">
-                    Nuvepro ensures that{" "}
+                    Exesum ensures that{" "}
                     <span className="holo-gradient-text font-semibold">learning leads to readiness,</span> so you stop
                     training for the sake of it and start building teams that perform.
                   </p>
@@ -101,13 +101,13 @@ export function JourneyAndSolutions() {
         </div>
       </section>
 
-      {/* Nuvepro's Solutions */}
+      {/* Exesum's Solutions */}
       <section id="solutions" className="relative border-t border-border bg-background py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <RevealSection className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
             <div>
               <p className="font-mono text-xs font-medium uppercase tracking-[0.22em] text-brand-deep">
-                Nuvepro&rsquo;s Solutions
+                Exesum&rsquo;s Solutions
               </p>
               <h2 className="mt-3 font-display text-4xl font-medium text-heading sm:text-5xl">
                 Solving Enterprise <span className="holo-gradient-text font-semibold">Talent Readiness</span> at Scale
@@ -132,7 +132,7 @@ export function JourneyAndSolutions() {
                 className="btn-holo-ghost inline-flex items-center gap-2 rounded-full px-4 py-2.5 font-mono text-xs font-medium"
               >
                 <Newspaper className="h-4 w-4 text-brand-deep" />
-                Nuvepro in the News
+                Exesum in the News
               </a>
             </div>
           </RevealSection>

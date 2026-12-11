@@ -172,7 +172,7 @@ export function SectorLandingPage({ config }: { config: SectorPageConfig }) {
 
       <WaveDivider from="dark" to="light" />
 
-      {/* 2. Key Challenge vs. Nuvepro Solution & Outcomes — Pearl Titanium (#F4F6F9) */}
+      {/* 2. Key Challenge vs. Exesum Solution & Outcomes — Pearl Titanium (#F4F6F9) */}
       <section id="sector-challenges" className="bg-secondary py-20 text-heading">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <RevealSection className="max-w-3xl">
@@ -186,7 +186,7 @@ export function SectorLandingPage({ config }: { config: SectorPageConfig }) {
 
           <div className="mt-10 hidden grid-cols-2 gap-5 px-2 font-mono text-xs font-medium uppercase tracking-[0.18em] text-muted-foreground md:grid">
             <span>Key Challenge</span>
-            <span className="text-brand-deep">Nuvepro&rsquo;s Solution</span>
+            <span className="text-brand-deep">Exesum&rsquo;s Solution</span>
           </div>
 
           <RevealSection className="mt-4 grid gap-4">
@@ -209,7 +209,7 @@ export function SectorLandingPage({ config }: { config: SectorPageConfig }) {
                     <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-brand-deep" />
                     <div>
                       <p className="mb-1 font-mono text-[10px] font-medium uppercase tracking-wider text-brand-deep md:hidden">
-                        Nuvepro&rsquo;s Solution
+                        Exesum&rsquo;s Solution
                       </p>
                       <p className="text-sm leading-relaxed text-muted-foreground sm:text-base">{pair.solution}</p>
                     </div>
@@ -332,7 +332,7 @@ export function SectorLandingPage({ config }: { config: SectorPageConfig }) {
                 className="btn-holo-ghost inline-flex items-center gap-2 rounded-full px-4 py-2.5 font-mono text-xs font-medium"
               >
                 <Newspaper className="h-4 w-4 text-brand-deep" />
-                Nuvepro in the News
+                Exesum in the News
               </a>
             </div>
           </RevealSection>

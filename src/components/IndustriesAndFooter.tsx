@@ -81,7 +81,7 @@ export function IndustriesAndFooter() {
               <span className="holo-gradient-text-light font-semibold">Every Industry</span>
             </h2>
             <p className="mt-4 text-base leading-[1.6] text-muted-foreground sm:text-[17px]">
-              Nuvepro&rsquo;s Transformational Role in Experiential learning &ndash; Unveiling Our Impact Across These
+              Exesum&rsquo;s Transformational Role in Experiential learning &ndash; Unveiling Our Impact Across These
               Key Sectors.
             </p>
           </RevealSection>
@@ -141,7 +141,7 @@ export function IndustriesAndFooter() {
           </h2>
           <p className="mx-auto mt-5 max-w-2xl text-base leading-[1.6] text-on-dark-muted sm:text-[17px]">
             Your next-gen workforce doesn&rsquo;t need another course. They need the right skills, in the right
-            environment, at the right time. Schedule a quick call to see how Nuvepro can enable project-ready teams in
+            environment, at the right time. Schedule a quick call to see how Exesum can enable project-ready teams in
             weeks.
           </p>
           <a
@@ -173,9 +173,9 @@ export function FooterSection() {
               className="inline-flex items-center gap-2.5"
             >
               <span className="flex h-8 w-8 items-center justify-center rounded-full border border-brand/55 bg-navy-soft font-display text-sm font-bold text-on-dark">
-                N
+                E
               </span>
-              <span className="font-display text-lg font-bold text-on-dark">Nuvepro</span>
+              <span className="font-display text-lg font-bold text-on-dark">Exesum</span>
             </a>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-on-dark-muted">
               Empowering Enterprises with AI-Powered, Real-World Project Readiness
@@ -223,7 +223,7 @@ export function FooterSection() {
         </div>
 
         <div className="mt-12 border-t border-navy-soft pt-6 text-center font-mono text-xs text-on-dark-muted/75">
-          Copyright&copy;2025 | Nuvepro Technologies Pvt Ltd. | All Rights Reserved.
+          Copyright&copy;2025 | Exesum Technologies Pvt Ltd. | All Rights Reserved.
         </div>
       </div>
     </footer>

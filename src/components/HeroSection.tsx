@@ -164,7 +164,7 @@ export function HeroSection() {
       <div className="border-t border-border bg-secondary/75 py-6">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <p className="mb-4 text-center font-mono text-[11px] font-medium uppercase tracking-[0.22em] text-muted-foreground">
-            Nuvepro is Project Readiness &middot; Upskilling + Skill Validation = Skill Development
+            Exesum is Project Readiness &middot; Upskilling + Skill Validation = Skill Development
           </p>
           <div
             className="overflow-hidden"

@@ -96,7 +96,7 @@ export function SolutionsHubPage() {
             <div>
               <span className="inline-flex items-center gap-2 rounded-full border border-border bg-secondary/70 px-3.5 py-1.5 font-mono text-[12px] font-normal tracking-[0.06em] text-muted-foreground backdrop-blur-md">
                 <Sparkles className="h-3.5 w-3.5 text-brand-deep" />
-                Nuvepro Solutions · End-to-End Workforce Readiness
+                Exesum Solutions · End-to-End Workforce Readiness
               </span>
 
               <h1 className="mt-6 font-display text-4xl font-medium leading-[1.08] tracking-[-0.025em] text-heading sm:text-5xl lg:text-[62px]">
@@ -105,7 +105,7 @@ export function SolutionsHubPage() {
               </h1>
 
               <p className="mt-6 max-w-xl text-base leading-[1.6] text-muted-foreground sm:text-[17px]">
-                Explore every Nuvepro solution — from campus onboarding, bench activation, and GenAI skilling to
+                Explore every Exesum solution — from campus onboarding, bench activation, and GenAI skilling to
                 auto-evaluated skill validation assessments and cohort labs.
               </p>
 
@@ -211,7 +211,7 @@ export function SolutionsHubPage() {
                 className="inline-flex items-center gap-2 rounded-full border border-border bg-card px-4 py-2.5 font-mono text-xs font-medium text-heading transition hover:border-brand"
               >
                 <Newspaper className="h-4 w-4 text-brand-deep" />
-                Nuvepro in the News
+                Exesum in the News
               </a>
             </div>
           </div>

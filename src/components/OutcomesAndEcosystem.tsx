@@ -20,7 +20,7 @@ export function OutcomesAndEcosystem() {
                     Trusted by Employees from Global Organizations to be Project Ready
                   </p>
                   <h2 className="mt-2 font-display text-2xl font-medium text-heading sm:text-3xl">
-                    Nuvepro is listed as a &ldquo;High - Performer&rdquo; in Virtual IT Labs Software on G2!
+                    Exesum is listed as a &ldquo;High - Performer&rdquo; in Virtual IT Labs Software on G2!
                   </h2>
                   <div className="mt-4 flex flex-wrap items-center gap-4">
                     <span className="inline-flex items-center gap-2 rounded-full border border-nebula-light/30 bg-gradient-to-r from-brand/15 to-nebula-light/15 px-4 py-1.5 text-sm font-medium text-heading">
@@ -99,10 +99,10 @@ export function OutcomesAndEcosystem() {
                 Ecosystem Integrations
               </p>
               <h2 className="mt-3 font-display text-3xl font-medium text-heading sm:text-4xl">
-                Nuvepro&rsquo;s Strategic Integrations, Trusted Partnerships &amp; Compliance
+                Exesum&rsquo;s Strategic Integrations, Trusted Partnerships &amp; Compliance
               </h2>
               <p className="mt-3 text-base leading-[1.6] text-muted-foreground">
-                Nuvepro connects with your existing learning and talent infrastructure to deliver hands-on labs and
+                Exesum connects with your existing learning and talent infrastructure to deliver hands-on labs and
                 real-time skill validation.
               </p>
             </div>
@@ -135,7 +135,7 @@ export function OutcomesAndEcosystem() {
               <HoloTiltCard variant="light" className="rounded-3xl p-7">
                 <div className="relative">
                   <h3 className="font-display text-xl font-medium text-heading">
-                    Connect Nuvepro to Your Talent Stack
+                    Connect Exesum to Your Talent Stack
                   </h3>
                   <p className="mt-1 text-sm text-muted-foreground">
                     Effortlessly integrate with your LMS, LXP, Skill Intelligence, HRIS, or Talent Platforms and enable

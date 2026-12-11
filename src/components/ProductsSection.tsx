@@ -63,7 +63,7 @@ export function ProductsSection() {
         <RevealSection className="flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
           <div>
             <p className="font-mono text-xs font-medium uppercase tracking-[0.22em] text-brand-deep">
-              Nuvepro&rsquo;s Products
+              Exesum&rsquo;s Products
             </p>
             <h2 className="mt-3 font-display text-4xl font-medium text-heading sm:text-5xl">
               Built for <span className="holo-gradient-text font-semibold">ProjectReady,</span> Outcome Driven Talent

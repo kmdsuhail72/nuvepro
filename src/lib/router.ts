@@ -38,17 +38,17 @@ const PATH_TO_PAGE: Record<string, NuveproPage> = {
 };
 
 const PAGE_TITLES: Record<NuveproPage, string> = {
-  home: "Nuvepro — AI-Powered Project Readiness & Hands-On Skill Development",
-  solutions: "Solutions | Enterprise Talent & Project Readiness — Nuvepro",
-  contact: "Contact Us | Schedule a Demo or Launch an AI Pilot — Nuvepro",
-  edtech: "EdTechs & Skilling Providers | Hands-On Labs & AI Skilling — Nuvepro",
-  its: "ITS Enterprises | AI-Powered Skilling for IT Services — Nuvepro",
-  "solution-freshers": "Freshers Onboarding Training | Job Readiness for New Graduates — Nuvepro",
-  "solution-bench": "Bench Management | Accelerate Bench-to-Billable Transition — Nuvepro",
-  "solution-project": "Project Readiness Training | Project-Based Learning — Nuvepro",
-  "solution-digital": "Improve ROI of Digital Learning Platforms | Hands-On Labs — Nuvepro",
-  "solution-genai": "GenAI Skilling | Powering GenAI Readiness — Nuvepro",
-  "solution-hackathons": "Hackathons | Real-World Readiness with Hackathons — Nuvepro",
+  home: "Exesum — AI-Powered Project Readiness & Hands-On Skill Development",
+  solutions: "Solutions | Enterprise Talent & Project Readiness — Exesum",
+  contact: "Contact Us | Schedule a Demo or Launch an AI Pilot — Exesum",
+  edtech: "EdTechs & Skilling Providers | Hands-On Labs & AI Skilling — Exesum",
+  its: "ITS Enterprises | AI-Powered Skilling for IT Services — Exesum",
+  "solution-freshers": "Freshers Onboarding Training | Job Readiness for New Graduates — Exesum",
+  "solution-bench": "Bench Management | Accelerate Bench-to-Billable Transition — Exesum",
+  "solution-project": "Project Readiness Training | Project-Based Learning — Exesum",
+  "solution-digital": "Improve ROI of Digital Learning Platforms | Hands-On Labs — Exesum",
+  "solution-genai": "GenAI Skilling | Powering GenAI Readiness — Exesum",
+  "solution-hackathons": "Hackathons | Real-World Readiness with Hackathons — Exesum",
 };
 
 const BASE_PREFIX = (import.meta.env.BASE_URL || "/").replace(/\/+$/, "");
